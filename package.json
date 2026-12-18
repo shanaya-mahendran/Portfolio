@@ -5,6 +5,7 @@
   "main": "index.js",
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/make-thumbs.mjs && node scripts/check-certificates.mjs",
     "build": "next build",
     "postbuild": "next-sitemap",
     "postinstall": "prisma generate",

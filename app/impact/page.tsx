@@ -85,11 +85,11 @@ export default function ImpactPage() {
       case 'Landmark':
         return <Landmark size={26} color="var(--accent)" />
       case 'Languages':
-        return <Languages size={26} color="#38bdf8" />
+        return <Languages size={26} color="var(--warn)" />
       case 'Sprout':
-        return <Sprout size={26} color="#34d399" />
+        return <Sprout size={26} color="var(--accent)" />
       case 'TrendingUp':
-        return <TrendingUp size={26} color="#fbbf24" />
+        return <TrendingUp size={26} color="var(--warn)" />
       default:
         return <Sparkles size={26} color="var(--accent)" />
     }
@@ -205,7 +205,7 @@ export default function ImpactPage() {
                       width: '52px',
                       height: '52px',
                       borderRadius: '14px',
-                      background: 'rgba(255, 255, 255, 0.05)',
+                      background: 'rgba(var(--overlay-rgb), 0.05)',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
@@ -221,7 +221,7 @@ export default function ImpactPage() {
                         <span
                           key={s}
                           className="sdg-pill"
-                          style={{ background: meta?.color || '#333' }}
+                          style={{ background: meta?.color || 'var(--oxblood)' }}
                         >
                           SDG {s}
                         </span>
@@ -259,7 +259,7 @@ export default function ImpactPage() {
                   style={{
                     padding: '12px 16px',
                     borderRadius: '8px',
-                    background: 'rgba(255, 255, 255, 0.03)',
+                    background: 'rgba(var(--overlay-rgb), 0.03)',
                     borderLeft: '3px solid var(--accent)',
                     fontSize: '0.84rem',
                     fontStyle: 'italic',
@@ -311,7 +311,7 @@ export default function ImpactPage() {
               </thead>
               <tbody>
                 {IMPACT_INITIATIVES.map(init => (
-                  <tr key={init.slug} style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
+                  <tr key={init.slug} style={{ borderBottom: '1px solid rgba(var(--overlay-rgb),0.05)' }}>
                     <td style={{ padding: '14px', fontWeight: 600, color: 'var(--text-primary)' }}>
                       <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
                         <Link href={`/impact/${init.slug}`} style={{ color: 'var(--text-primary)', textDecoration: 'none' }}>
@@ -324,9 +324,9 @@ export default function ImpactPage() {
                               fontFamily: 'var(--font-mono)',
                               padding: '2px 8px',
                               borderRadius: '12px',
-                              background: 'rgba(16, 185, 129, 0.15)',
-                              border: '1px solid rgba(52, 211, 153, 0.4)',
-                              color: '#34d399',
+                              background: 'rgba(var(--accent-rgb), 0.15)',
+                              border: '1px solid rgba(var(--accent-rgb), 0.4)',
+                              color: 'var(--accent)',
                               fontWeight: 700,
                               whiteSpace: 'nowrap'
                             }}
@@ -342,7 +342,7 @@ export default function ImpactPage() {
                           <span
                             key={s}
                             className="sdg-pill"
-                            style={{ background: SDG_METADATA[s]?.color || '#555' }}
+                            style={{ background: SDG_METADATA[s]?.color || 'var(--oxblood)' }}
                           >
                             SDG {s}
                           </span>
@@ -357,9 +357,9 @@ export default function ImpactPage() {
                           gap: '6px',
                           padding: '4px 10px',
                           borderRadius: '20px',
-                          background: 'rgba(52, 211, 153, 0.1)',
-                          border: '1px solid rgba(52, 211, 153, 0.3)',
-                          color: '#34d399',
+                          background: 'rgba(var(--accent-rgb), 0.1)',
+                          border: '1px solid rgba(var(--accent-rgb), 0.3)',
+                          color: 'var(--accent)',
                           fontSize: '0.75rem',
                           fontFamily: 'var(--font-mono)',
                           fontWeight: 700
@@ -408,10 +408,10 @@ export default function ImpactPage() {
                 onClick={() => setSelectedTrack('SWOC')}
                 className={`tab-btn ${selectedTrack === 'SWOC' ? 'active' : ''}`}
                 style={{
-                  border: selectedTrack === 'SWOC' ? '1px solid #10b981' : undefined
+                  border: selectedTrack === 'SWOC' ? '1px solid var(--accent)' : undefined
                 }}
               >
-                <span style={{ color: '#34d399', fontWeight: 700 }}>★ SWoC Season 7 Flagships ({swocCount})</span>
+                <span style={{ color: 'var(--accent)', fontWeight: 700 }}>★ SWoC Season 7 Flagships ({swocCount})</span>
               </button>
               <button
                 onClick={() => setSelectedTrack('REGIONAL')}
@@ -488,7 +488,7 @@ export default function ImpactPage() {
                       style={{
                         position: 'absolute',
                         inset: 0,
-                        background: 'linear-gradient(to top, rgba(14,7,19,0.92) 0%, rgba(14,7,19,0.2) 60%, transparent 100%)'
+                        background: 'linear-gradient(to top, rgba(var(--wine-rgb),0.92) 0%, rgba(var(--wine-rgb),0.2) 60%, transparent 100%)'
                       }}
                     />
 
@@ -509,12 +509,12 @@ export default function ImpactPage() {
                           style={{
                             padding: '4px 10px',
                             borderRadius: '20px',
-                            background: 'linear-gradient(135deg, #10b981 0%, #059669 100%)',
-                            color: '#ffffff',
+                            background: 'linear-gradient(135deg, var(--action-bg) 0%, var(--action-bg-hover) 100%)',
+                            color: 'var(--action-ink)',
                             fontSize: '0.72rem',
                             fontWeight: 800,
                             fontFamily: 'var(--font-mono)',
-                            boxShadow: '0 4px 12px rgba(16, 185, 129, 0.4)',
+                            boxShadow: '0 4px 12px rgba(var(--accent-rgb), 0.4)',
                             display: 'inline-flex',
                             alignItems: 'center',
                             gap: '4px'
@@ -527,10 +527,10 @@ export default function ImpactPage() {
                         style={{
                           padding: '4px 10px',
                           borderRadius: '20px',
-                          background: 'rgba(14, 7, 19, 0.85)',
+                          background: 'rgba(var(--wine-rgb), 0.85)',
                           backdropFilter: 'blur(8px)',
-                          border: '1px solid rgba(52, 211, 153, 0.4)',
-                          color: '#34d399',
+                          border: '1px solid rgba(var(--accent-rgb), 0.4)',
+                          color: 'var(--accent)',
                           fontSize: '0.72rem',
                           fontWeight: 700,
                           fontFamily: 'var(--font-mono)'
@@ -556,7 +556,7 @@ export default function ImpactPage() {
                         <span
                           key={s}
                           className="sdg-pill"
-                          style={{ background: SDG_METADATA[s]?.color || '#444' }}
+                          style={{ background: SDG_METADATA[s]?.color || 'var(--oxblood)' }}
                         >
                           SDG {s}
                         </span>
@@ -602,7 +602,7 @@ export default function ImpactPage() {
                       style={{
                         padding: '12px',
                         borderRadius: '8px',
-                        background: 'rgba(255, 255, 255, 0.02)',
+                        background: 'rgba(var(--overlay-rgb), 0.02)',
                         border: '1px solid var(--border-color)',
                         fontSize: '0.8rem',
                         color: 'var(--text-muted)',
@@ -633,12 +633,12 @@ export default function ImpactPage() {
                         </span>
                         <span
                           style={{
-                            color: '#34d399',
+                            color: 'var(--accent)',
                             fontWeight: 700,
                             padding: '2px 8px',
                             borderRadius: '12px',
-                            background: 'rgba(52, 211, 153, 0.1)',
-                            border: '1px solid rgba(52, 211, 153, 0.3)'
+                            background: 'rgba(var(--accent-rgb), 0.1)',
+                            border: '1px solid rgba(var(--accent-rgb), 0.3)'
                           }}
                         >
                           STAGE {currentStepIndex + 1} OF 6
@@ -670,7 +670,7 @@ export default function ImpactPage() {
                         }}
                       >
                         <span style={{ color: 'var(--text-primary)', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '6px' }}>
-                          <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: '#34d399', display: 'inline-block' }} />
+                          <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: 'var(--accent)', display: 'inline-block' }} />
                           Current: <span style={{ color: 'var(--accent)' }}>{init.phase}</span>
                         </span>
                         <span style={{ color: 'var(--text-muted)', fontSize: '0.72rem', fontFamily: 'var(--font-mono)' }}>
@@ -733,13 +733,13 @@ export default function ImpactPage() {
               </div>
             </div>
             <div className="stats-counter-card">
-              <div className="stats-num" style={{ color: '#34d399' }}>{totalInitiatives} In Flight</div>
+              <div className="stats-num" style={{ color: 'var(--accent)' }}>{totalInitiatives} In Flight</div>
               <div style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', fontFamily: 'var(--font-mono)' }}>
                 ACTIVE LIFE-CYCLES
               </div>
             </div>
             <div className="stats-counter-card">
-              <div className="stats-num" style={{ color: '#fbbf24' }}>
+              <div className="stats-num" style={{ color: 'var(--warn)' }}>
                 {completedMilestones} / {totalMilestones}
               </div>
               <div style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', fontFamily: 'var(--font-mono)' }}>
@@ -747,7 +747,7 @@ export default function ImpactPage() {
               </div>
             </div>
             <div className="stats-counter-card">
-              <div className="stats-num" style={{ color: '#60a5fa' }}>{allUniqueSdgs.length}</div>
+              <div className="stats-num" style={{ color: 'var(--warn)' }}>{allUniqueSdgs.length}</div>
               <div style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', fontFamily: 'var(--font-mono)' }}>
                 UNIQUE SDGS ADDRESSED
               </div>
@@ -806,7 +806,7 @@ export default function ImpactPage() {
                           fontFamily: 'var(--font-mono)',
                           padding: '4px 10px',
                           borderRadius: '20px',
-                          background: 'rgba(255, 255, 255, 0.05)',
+                          background: 'rgba(var(--overlay-rgb), 0.05)',
                           border: '1px solid var(--border-color)',
                           color: 'var(--text-secondary)'
                         }}
@@ -845,11 +845,11 @@ export default function ImpactPage() {
                                   padding: '14px',
                                   borderRadius: '8px',
                                   background: milestone.isCompleted
-                                    ? 'rgba(52, 211, 153, 0.04)'
-                                    : 'rgba(255, 255, 255, 0.02)',
+                                    ? 'rgba(var(--accent-rgb), 0.04)'
+                                    : 'rgba(var(--overlay-rgb), 0.02)',
                                   border: `1px solid ${
                                     milestone.isCompleted
-                                      ? 'rgba(52, 211, 153, 0.25)'
+                                      ? 'rgba(var(--accent-rgb), 0.25)'
                                       : 'var(--border-color)'
                                   }`
                                 }}
@@ -859,9 +859,9 @@ export default function ImpactPage() {
                                     width: '24px',
                                     height: '24px',
                                     borderRadius: '50%',
-                                    background: milestone.isCompleted ? '#10b981' : 'transparent',
+                                    background: milestone.isCompleted ? 'var(--accent)' : 'transparent',
                                     border: `2px solid ${
-                                      milestone.isCompleted ? '#34d399' : 'var(--text-muted)'
+                                      milestone.isCompleted ? 'var(--accent)' : 'var(--text-muted)'
                                     }`,
                                     display: 'flex',
                                     alignItems: 'center',
@@ -870,7 +870,7 @@ export default function ImpactPage() {
                                     marginTop: '2px'
                                   }}
                                 >
-                                  {milestone.isCompleted && <Check size={14} color="#fff" />}
+                                  {milestone.isCompleted && <Check size={14} color="var(--action-ink)" />}
                                 </div>
 
                                 <div style={{ flex: 1 }}>
@@ -890,7 +890,7 @@ export default function ImpactPage() {
                                       style={{
                                         fontSize: '0.75rem',
                                         fontFamily: 'var(--font-mono)',
-                                        color: milestone.isCompleted ? '#34d399' : 'var(--text-muted)'
+                                        color: milestone.isCompleted ? 'var(--accent)' : 'var(--text-muted)'
                                       }}
                                     >
                                       {milestone.targetQuarter} · {milestone.isCompleted ? 'COMPLETED' : 'PENDING'}
@@ -941,12 +941,12 @@ export default function ImpactPage() {
           className="glass-panel"
           style={{
             padding: '36px',
-            borderLeft: '4px solid #34d399',
+            borderLeft: '4px solid var(--accent)',
             marginBottom: '40px'
           }}
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '14px' }}>
-            <AlertCircle size={24} color="#34d399" />
+            <AlertCircle size={24} color="var(--accent)" />
             <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.25rem', fontWeight: 700 }}>
               Methodology & Responsible Civic Tech Disclaimer
             </h3>
@@ -957,13 +957,13 @@ export default function ImpactPage() {
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '20px', fontSize: '0.85rem', color: 'var(--text-primary)' }}>
             <span style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-              <CheckCircle2 size={16} color="#34d399" /> Open-source & non-commercial public goods
+              <CheckCircle2 size={16} color="var(--accent)" /> Open-source & non-commercial public goods
             </span>
             <span style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-              <CheckCircle2 size={16} color="#34d399" /> Human rights & privacy-preserving by design
+              <CheckCircle2 size={16} color="var(--accent)" /> Human rights & privacy-preserving by design
             </span>
             <span style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-              <CheckCircle2 size={16} color="#34d399" /> Grounded in real-world Sri Lankan constraints
+              <CheckCircle2 size={16} color="var(--accent)" /> Grounded in real-world Sri Lankan constraints
             </span>
           </div>
         </motion.div>

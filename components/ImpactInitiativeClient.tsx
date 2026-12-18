@@ -60,7 +60,7 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
               fontWeight: 600,
               padding: '6px 14px',
               borderRadius: '50px',
-              background: 'rgba(255, 255, 255, 0.04)',
+              background: 'rgba(var(--overlay-rgb), 0.04)',
               border: '1px solid var(--border-color)',
               transition: 'all 0.2s ease'
             }}
@@ -81,7 +81,7 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
             style={{
               height: '4px',
               width: '120px',
-              background: 'linear-gradient(90deg, #34d399, var(--accent))',
+              background: 'linear-gradient(90deg, var(--accent), var(--accent))',
               borderRadius: '2px',
               marginBottom: '20px'
             }}
@@ -96,10 +96,10 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
                   key={s}
                   className="sdg-pill"
                   style={{
-                    background: meta?.color || '#333',
+                    background: meta?.color || 'var(--oxblood)',
                     padding: '6px 14px',
                     fontSize: '0.8rem',
-                    boxShadow: `0 4px 14px ${meta?.color || '#000'}44`
+                    boxShadow: '0 4px 14px var(--shadow-color)'
                   }}
                 >
                   SDG {s}: {meta?.title}
@@ -115,12 +115,12 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
                   gap: '6px',
                   padding: '6px 14px',
                   borderRadius: '30px',
-                  background: 'linear-gradient(135deg, #10b981 0%, #059669 100%)',
-                  color: '#ffffff',
+                  background: 'linear-gradient(135deg, var(--action-bg) 0%, var(--action-bg-hover) 100%)',
+                  color: 'var(--action-ink)',
                   fontSize: '0.8rem',
                   fontWeight: 800,
                   fontFamily: 'var(--font-mono)',
-                  boxShadow: '0 4px 14px rgba(16, 185, 129, 0.4)'
+                  boxShadow: '0 4px 14px rgba(var(--accent-rgb), 0.4)'
                 }}
               >
                 ★ SWOC SEASON 7 PROPOSAL
@@ -134,9 +134,9 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
                 gap: '6px',
                 padding: '6px 14px',
                 borderRadius: '30px',
-                background: 'rgba(52, 211, 153, 0.12)',
-                border: '1px solid rgba(52, 211, 153, 0.4)',
-                color: '#34d399',
+                background: 'rgba(var(--accent-rgb), 0.12)',
+                border: '1px solid rgba(var(--accent-rgb), 0.4)',
+                color: 'var(--accent)',
                 fontSize: '0.8rem',
                 fontWeight: 700,
                 fontFamily: 'var(--font-mono)'
@@ -154,8 +154,8 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
                 padding: '20px 24px',
                 borderRadius: 'var(--radius)',
                 marginBottom: '28px',
-                border: '1px solid rgba(16, 185, 129, 0.35)',
-                background: 'rgba(16, 185, 129, 0.04)',
+                border: '1px solid rgba(var(--accent-rgb), 0.35)',
+                background: 'rgba(var(--accent-rgb), 0.04)',
                 display: 'grid',
                 gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))',
                 gap: '16px'
@@ -165,7 +165,7 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
                 <div style={{ fontSize: '0.72rem', fontFamily: 'var(--font-mono)', color: 'var(--text-muted)' }}>
                   PROGRAM & SEASON
                 </div>
-                <div style={{ fontSize: '0.96rem', fontWeight: 700, color: '#34d399', marginTop: '2px' }}>
+                <div style={{ fontSize: '0.96rem', fontWeight: 700, color: 'var(--accent)', marginTop: '2px' }}>
                   Social Winter of Code · S7
                 </div>
               </div>
@@ -239,10 +239,10 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
             style={{
               padding: '24px',
               marginBottom: '32px',
-              borderLeft: '4px solid #34d399'
+              borderLeft: '4px solid var(--accent)'
             }}
           >
-            <div style={{ fontSize: '0.78rem', fontFamily: 'var(--font-mono)', color: '#34d399', marginBottom: '6px' }}>
+            <div style={{ fontSize: '0.78rem', fontFamily: 'var(--font-mono)', color: 'var(--accent)', marginBottom: '6px' }}>
               PRIMARY CIVIC OBJECTIVE
             </div>
             <p style={{ fontSize: '1.02rem', lineHeight: '1.7', color: 'var(--text-primary)' }}>
@@ -274,12 +274,12 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
               <span style={{ letterSpacing: '0.06em', fontWeight: 600 }}>LIFECYCLE MATURITY PROGRESSION</span>
               <span
                 style={{
-                  color: '#34d399',
+                  color: 'var(--accent)',
                   fontWeight: 700,
                   padding: '3px 10px',
                   borderRadius: '12px',
-                  background: 'rgba(52, 211, 153, 0.1)',
-                  border: '1px solid rgba(52, 211, 153, 0.3)'
+                  background: 'rgba(var(--accent-rgb), 0.1)',
+                  border: '1px solid rgba(var(--accent-rgb), 0.3)'
                 }}
               >
                 PHASE {currentStepIndex + 1} OF 6: {initiative.phase.toUpperCase()}
@@ -325,7 +325,7 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
               <strong>Regional Focus:</strong> {initiative.provinces.join(', ')}
             </span>
             <span style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-              <Users size={16} color="#34d399" />
+              <Users size={16} color="var(--accent)" />
               <strong>End-Users:</strong> {initiative.targetDemographic}
             </span>
           </div>
@@ -359,7 +359,7 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
             overflow: 'hidden',
             marginBottom: '64px',
             border: '1px solid var(--border-color)',
-            boxShadow: '0 20px 50px rgba(0,0,0,0.5)'
+            boxShadow: '0 20px 50px rgba(var(--shadow-rgb),0.5)'
           }}
         >
           <Image
@@ -373,7 +373,7 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
             style={{
               position: 'absolute',
               inset: 0,
-              background: 'linear-gradient(to top, rgba(14, 7, 19, 0.9) 0%, rgba(14, 7, 19, 0.2) 60%, transparent 100%)'
+              background: 'linear-gradient(to top, rgba(var(--wine-rgb), 0.9) 0%, rgba(var(--wine-rgb), 0.2) 60%, transparent 100%)'
             }}
           />
         </div>
@@ -404,11 +404,11 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
             className="glass-panel"
             style={{
               padding: '24px',
-              borderLeft: '4px solid #f59e0b',
+              borderLeft: '4px solid var(--warn)',
               marginBottom: '28px'
             }}
           >
-            <div style={{ fontSize: '0.8rem', fontFamily: 'var(--font-mono)', color: '#fbbf24', marginBottom: '6px' }}>
+            <div style={{ fontSize: '0.8rem', fontFamily: 'var(--font-mono)', color: 'var(--warn)', marginBottom: '6px' }}>
               {initiative.isSWoC ? 'REGIONAL & ECOSYSTEM CONTEXT' : 'SRI LANKAN ECONOMIC & GEOGRAPHIC CONTEXT'}
             </div>
             <p style={{ fontSize: '0.96rem', lineHeight: '1.7', color: 'var(--text-secondary)' }}>
@@ -508,8 +508,8 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
             style={{
               padding: '20px',
               borderRadius: 'var(--radius)',
-              background: 'rgba(52, 211, 153, 0.05)',
-              border: '1px solid rgba(52, 211, 153, 0.25)',
+              background: 'rgba(var(--accent-rgb), 0.05)',
+              border: '1px solid rgba(var(--accent-rgb), 0.25)',
               fontSize: '0.92rem',
               color: 'var(--text-primary)'
             }}
@@ -566,7 +566,7 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
                   style={{
                     padding: '14px 18px',
                     borderRadius: '8px',
-                    background: 'rgba(255, 255, 255, 0.02)',
+                    background: 'rgba(var(--overlay-rgb), 0.02)',
                     border: '1px solid var(--border-color)',
                     fontSize: '0.92rem',
                     color: 'var(--text-secondary)'
@@ -581,7 +581,7 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
           {/* Key Innovations */}
           <div>
             <h4 style={{ fontSize: '0.95rem', color: 'var(--text-primary)', marginBottom: '14px', display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <Sparkles size={16} color="#34d399" /> Key Civic-Tech Innovations
+              <Sparkles size={16} color="var(--accent)" /> Key Civic-Tech Innovations
             </h4>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '14px' }}>
               {initiative.proposedSolution.keyInnovations.map((inn, i) => (
@@ -590,7 +590,7 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
                   style={{
                     padding: '16px',
                     borderRadius: '8px',
-                    background: 'rgba(255, 255, 255, 0.03)',
+                    background: 'rgba(var(--overlay-rgb), 0.03)',
                     border: '1px solid var(--border-color)',
                     fontSize: '0.88rem',
                     color: 'var(--text-primary)'
@@ -634,7 +634,7 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
                   style={{
                     padding: '6px 14px',
                     borderRadius: '8px',
-                    background: 'rgba(255, 255, 255, 0.05)',
+                    background: 'rgba(var(--overlay-rgb), 0.05)',
                     border: '1px solid var(--border-color)',
                     fontSize: '0.84rem',
                     fontFamily: 'var(--font-mono)',
@@ -746,7 +746,7 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
                   display: 'flex',
                   alignItems: 'flex-start',
                   gap: '16px',
-                  borderLeft: m.isCompleted ? '4px solid #10b981' : '4px solid var(--border-color)'
+                  borderLeft: m.isCompleted ? '4px solid var(--accent)' : '4px solid var(--border-color)'
                 }}
               >
                 <div
@@ -754,8 +754,8 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
                     width: '28px',
                     height: '28px',
                     borderRadius: '50%',
-                    background: m.isCompleted ? '#10b981' : 'transparent',
-                    border: `2px solid ${m.isCompleted ? '#34d399' : 'var(--text-muted)'}`,
+                    background: m.isCompleted ? 'var(--accent)' : 'transparent',
+                    border: `2px solid ${m.isCompleted ? 'var(--accent)' : 'var(--text-muted)'}`,
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -763,7 +763,7 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
                     marginTop: '2px'
                   }}
                 >
-                  {m.isCompleted && <Check size={16} color="#fff" />}
+                  {m.isCompleted && <Check size={16} color="var(--action-ink)" />}
                 </div>
 
                 <div style={{ flex: 1 }}>
@@ -777,8 +777,8 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
                         fontFamily: 'var(--font-mono)',
                         padding: '3px 8px',
                         borderRadius: '4px',
-                        background: m.isCompleted ? 'rgba(52, 211, 153, 0.15)' : 'rgba(255, 255, 255, 0.05)',
-                        color: m.isCompleted ? '#34d399' : 'var(--text-muted)'
+                        background: m.isCompleted ? 'rgba(var(--accent-rgb), 0.15)' : 'rgba(var(--overlay-rgb), 0.05)',
+                        color: m.isCompleted ? 'var(--accent)' : 'var(--text-muted)'
                       }}
                     >
                       {m.targetQuarter} · {m.isCompleted ? 'COMPLETED' : 'IN PROGRESS'}
@@ -831,7 +831,7 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
                 <div style={{ fontSize: '0.78rem', fontFamily: 'var(--font-mono)', color: 'var(--text-muted)', textTransform: 'uppercase' }}>
                   {sc.metric}
                 </div>
-                <div style={{ fontSize: '1.45rem', fontWeight: 700, color: '#34d399', margin: '8px 0 10px 0' }}>
+                <div style={{ fontSize: '1.45rem', fontWeight: 700, color: 'var(--accent)', margin: '8px 0 10px 0' }}>
                   {sc.target}
                 </div>
                 <div style={{ fontSize: '0.84rem', color: 'var(--text-secondary)' }}>
@@ -851,12 +851,12 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
           className="glass-panel"
           style={{
             padding: '32px',
-            borderLeft: '4px solid #f87171',
+            borderLeft: '4px solid var(--warn)',
             marginBottom: '60px'
           }}
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '12px' }}>
-            <ShieldAlert size={22} color="#f87171" />
+            <ShieldAlert size={22} color="var(--warn)" />
             <h3 style={{ fontFamily: 'var(--font-heading)', fontSize: '1.2rem', fontWeight: 700 }}>
               Operational Assumptions & Governance Ethics
             </h3>
@@ -916,7 +916,7 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
                     <span
                       key={s}
                       className="sdg-pill"
-                      style={{ background: SDG_METADATA[s]?.color || '#555', fontSize: '0.68rem', padding: '2px 8px' }}
+                      style={{ background: SDG_METADATA[s]?.color || 'var(--oxblood)', fontSize: '0.68rem', padding: '2px 8px' }}
                     >
                       SDG {s}
                     </span>
@@ -928,7 +928,7 @@ export default function ImpactInitiativeClient({ initiative }: Props) {
                 <div style={{ fontSize: '0.84rem', color: 'var(--text-secondary)', marginBottom: '14px', flex: 1 }}>
                   {other.tagline}
                 </div>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '0.82rem', color: '#34d399', fontWeight: 600 }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '0.82rem', color: 'var(--accent)', fontWeight: 600 }}>
                   View Full Dossier <ChevronRight size={14} />
                 </div>
               </Link>

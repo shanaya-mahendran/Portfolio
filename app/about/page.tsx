@@ -105,14 +105,14 @@ export default function AboutPage() {
               overflow: 'hidden',
               border: '1px solid var(--border-color)',
               minHeight: '320px',
-              background: 'linear-gradient(145deg, rgba(12, 18, 24, 0.96), rgba(17, 24, 39, 0.92) 52%, rgba(15, 23, 42, 0.98))'
+              background: 'linear-gradient(145deg, var(--bg-surface), var(--bg-surface-light) 52%, var(--bg-surface))'
             }}
           >
             <div
               style={{
                 position: 'absolute',
                 inset: 0,
-                background: 'radial-gradient(circle at top left, rgba(45, 212, 191, 0.18), transparent 42%), radial-gradient(circle at bottom right, rgba(59, 130, 246, 0.18), transparent 38%)'
+                background: 'radial-gradient(circle at top left, rgba(var(--accent-rgb), 0.18), transparent 42%), radial-gradient(circle at bottom right, rgba(var(--warn-rgb), 0.18), transparent 38%)'
               }}
             />
             <motion.div
@@ -121,18 +121,18 @@ export default function AboutPage() {
               animate="show"
               style={{ position: 'relative', zIndex: 1, textAlign: 'center', padding: '32px' }}
             >
-              <div style={{ position: 'absolute', inset: 'auto 12% 18% 12%', height: '1px', background: 'linear-gradient(90deg, transparent, rgba(255,255,255,0.14), transparent)' }} />
+              <div style={{ position: 'absolute', inset: 'auto 12% 18% 12%', height: '1px', background: 'linear-gradient(90deg, transparent, rgba(var(--overlay-rgb),0.14), transparent)' }} />
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.02em', fontFamily: 'var(--font-heading)', fontWeight: 800, lineHeight: 0.9, letterSpacing: '-0.08em' }}>
                 <motion.span
                   custom={-1}
                   variants={letterVariants}
                   style={{
                     fontSize: 'clamp(4.5rem, 15vw, 10rem)',
-                    background: 'linear-gradient(135deg, #ffffff 0%, #d4d4d8 38%, #22d3ee 100%)',
+                    background: 'linear-gradient(135deg, var(--text-primary) 0%, var(--warn) 100%)',
                     WebkitBackgroundClip: 'text',
                     backgroundClip: 'text',
                     color: 'transparent',
-                    textShadow: '0 12px 40px rgba(0,0,0,0.35)'
+                    textShadow: '0 12px 40px rgba(var(--shadow-rgb),0.35)'
                   }}
                 >
                   S
@@ -142,11 +142,11 @@ export default function AboutPage() {
                   variants={letterVariants}
                   style={{
                     fontSize: 'clamp(4.5rem, 15vw, 10rem)',
-                    background: 'linear-gradient(135deg, #ffffff 0%, #d4d4d8 38%, #a78bfa 100%)',
+                    background: 'linear-gradient(135deg, var(--text-primary) 0%, var(--accent) 100%)',
                     WebkitBackgroundClip: 'text',
                     backgroundClip: 'text',
                     color: 'transparent',
-                    textShadow: '0 12px 40px rgba(0,0,0,0.35)'
+                    textShadow: '0 12px 40px rgba(var(--shadow-rgb),0.35)'
                   }}
                 >
                   M
@@ -161,7 +161,7 @@ export default function AboutPage() {
                   fontSize: '0.75rem',
                   letterSpacing: '0.15em',
                   textTransform: 'uppercase',
-                  color: 'rgba(255,255,255,0.72)',
+                  color: 'var(--text-muted)',
                   whiteSpace: 'normal',
                   wordWrap: 'break-word',
                   maxWidth: '90%',

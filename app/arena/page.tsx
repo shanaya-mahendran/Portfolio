@@ -134,26 +134,26 @@ export default function ArenaPage() {
                 TOTAL SPRINT BUILDS
               </div>
             </div>
-            <div className="stats-counter-card" style={{ borderColor: 'rgba(245, 158, 11, 0.4)' }}>
-              <div className="stats-num" style={{ color: '#fbbf24' }}>{podiumCount} 🏆</div>
+            <div className="stats-counter-card" style={{ borderColor: 'rgba(var(--warn-rgb), 0.4)' }}>
+              <div className="stats-num" style={{ color: 'var(--warn)' }}>{podiumCount} 🏆</div>
               <div style={{ fontSize: '0.78rem', color: 'var(--text-secondary)', fontFamily: 'var(--font-mono)' }}>
                 PODIUM FINISHES
               </div>
             </div>
-            <div className="stats-counter-card" style={{ borderColor: 'rgba(96, 165, 250, 0.4)' }}>
-              <div className="stats-num" style={{ color: '#60a5fa' }}>{finalistCount}</div>
+            <div className="stats-counter-card" style={{ borderColor: 'rgba(var(--warn-rgb), 0.4)' }}>
+              <div className="stats-num" style={{ color: 'var(--warn)' }}>{finalistCount}</div>
               <div style={{ fontSize: '0.78rem', color: 'var(--text-secondary)', fontFamily: 'var(--font-mono)' }}>
                 FINALIST BUILDS
               </div>
             </div>
-            <div className="stats-counter-card" style={{ borderColor: 'rgba(239, 68, 68, 0.4)' }}>
-              <div className="stats-num" style={{ color: '#f87171' }}>{attemptCount} ⚔️</div>
+            <div className="stats-counter-card" style={{ borderColor: 'rgba(var(--warn-rgb), 0.4)' }}>
+              <div className="stats-num" style={{ color: 'var(--warn)' }}>{attemptCount} ⚔️</div>
               <div style={{ fontSize: '0.78rem', color: 'var(--text-secondary)', fontFamily: 'var(--font-mono)' }}>
                 POST-MORTEMS
               </div>
             </div>
-            <div className="stats-counter-card" style={{ borderColor: 'rgba(139, 92, 246, 0.4)' }}>
-              <div className="stats-num" style={{ color: '#a78bfa' }}>{labCount} 🧪</div>
+            <div className="stats-counter-card" style={{ borderColor: 'rgba(var(--accent-rgb), 0.4)' }}>
+              <div className="stats-num" style={{ color: 'var(--accent)' }}>{labCount} 🧪</div>
               <div style={{ fontSize: '0.78rem', color: 'var(--text-secondary)', fontFamily: 'var(--font-mono)' }}>
                 EXPERIMENTAL LABS
               </div>
@@ -179,25 +179,25 @@ export default function ArenaPage() {
               onClick={() => setSelectedCategory('PODIUM')}
               className={`tab-btn ${selectedCategory === 'PODIUM' ? 'active' : ''}`}
             >
-              <Trophy size={16} color="#fbbf24" /> Podium Finishes ({podiumCount})
+              <Trophy size={16} color="var(--warn)" /> Podium Finishes ({podiumCount})
             </button>
             <button
               onClick={() => setSelectedCategory('FINALIST')}
               className={`tab-btn ${selectedCategory === 'FINALIST' ? 'active' : ''}`}
             >
-              <Sparkles size={16} color="#60a5fa" /> Finalists ({finalistCount})
+              <Sparkles size={16} color="var(--warn)" /> Finalists ({finalistCount})
             </button>
             <button
               onClick={() => setSelectedCategory('ATTEMPT')}
               className={`tab-btn ${selectedCategory === 'ATTEMPT' ? 'active' : ''}`}
             >
-              <Swords size={16} color="#f87171" /> The Attempts ({attemptCount})
+              <Swords size={16} color="var(--warn)" /> The Attempts ({attemptCount})
             </button>
             <button
               onClick={() => setSelectedCategory('LAB')}
               className={`tab-btn ${selectedCategory === 'LAB' ? 'active' : ''}`}
             >
-              <FlaskConical size={16} color="#a78bfa" /> The Experimental Lab ({labCount})
+              <FlaskConical size={16} color="var(--accent)" /> The Experimental Lab ({labCount})
             </button>
           </div>
         </motion.div>
@@ -215,7 +215,7 @@ export default function ArenaPage() {
             marginBottom: '36px',
             padding: '16px',
             borderRadius: 'var(--radius)',
-            background: 'rgba(255, 255, 255, 0.02)',
+            background: 'rgba(var(--overlay-rgb), 0.02)',
             border: '1px solid var(--border-color)'
           }}
         >
@@ -396,7 +396,7 @@ export default function ArenaPage() {
                         style={{
                           position: 'absolute',
                           inset: 0,
-                          background: 'linear-gradient(to top, rgba(14,7,19,0.92) 0%, rgba(14,7,19,0.2) 60%, transparent 100%)'
+                          background: 'linear-gradient(to top, rgba(var(--wine-rgb),0.92) 0%, rgba(var(--wine-rgb),0.2) 60%, transparent 100%)'
                         }}
                       />
 
@@ -495,7 +495,7 @@ export default function ArenaPage() {
                               fontFamily: 'var(--font-mono)',
                               padding: '3px 9px',
                               borderRadius: '4px',
-                              background: 'rgba(255, 255, 255, 0.04)',
+                              background: 'rgba(var(--overlay-rgb), 0.04)',
                               border: '1px solid var(--border-color)',
                               color: 'var(--text-muted)'
                             }}
@@ -574,13 +574,13 @@ export default function ArenaPage() {
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '16px', fontSize: '0.85rem', color: 'var(--text-primary)' }}>
             <span style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-              <CheckCircle2 size={16} color="#34d399" /> Root cause analysis over excuses
+              <CheckCircle2 size={16} color="var(--accent)" /> Root cause analysis over excuses
             </span>
             <span style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-              <CheckCircle2 size={16} color="#34d399" /> Architectural trade-offs quantified
+              <CheckCircle2 size={16} color="var(--accent)" /> Architectural trade-offs quantified
             </span>
             <span style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-              <CheckCircle2 size={16} color="#34d399" /> Lessons incorporated into production systems
+              <CheckCircle2 size={16} color="var(--accent)" /> Lessons incorporated into production systems
             </span>
           </div>
         </motion.div>
@@ -598,7 +598,7 @@ export default function ArenaPage() {
               alignItems: 'center',
               justifyContent: 'center',
               padding: '20px',
-              background: 'rgba(0, 0, 0, 0.75)',
+              background: 'rgba(var(--shadow-rgb), 0.75)',
               backdropFilter: 'blur(8px)'
             }}
             onClick={() => setQuickViewEntry(null)}
@@ -627,7 +627,7 @@ export default function ArenaPage() {
                   position: 'absolute',
                   top: '20px',
                   right: '20px',
-                  background: 'rgba(255, 255, 255, 0.05)',
+                  background: 'rgba(var(--overlay-rgb), 0.05)',
                   border: '1px solid var(--border-color)',
                   borderRadius: '50%',
                   padding: '8px',
@@ -679,7 +679,7 @@ export default function ArenaPage() {
                   style={{
                     padding: '14px',
                     borderRadius: '8px',
-                    background: 'rgba(255, 255, 255, 0.03)',
+                    background: 'rgba(var(--overlay-rgb), 0.03)',
                     borderLeft: '3px solid var(--accent)',
                     fontSize: '0.9rem',
                     color: 'var(--text-primary)'

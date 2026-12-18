@@ -1,0 +1,544 @@
+:root {
+  /* Oxblood & Pistachio palette: wine black, oxblood, pistachio, clay rose, cream */
+  --cover: #6B1D2E;
+  --cover-deep: #55172A;
+  --foil: #F6EFE4;
+  --lining: #2E0D17;
+  --cream: #F6EFE4;
+  --parchment: #EDE3D3;
+  --desk: #F6EFE4;
+  --desk-light: rgb(191 220 166 / .40);
+  --ink: #1C0A0F;
+  --muted: #6B1D2E;
+  --accent: #6B1D2E;
+  --accent-glow: rgb(107 29 46 / .18);
+  --control-bg: transparent;
+  --control-bg-hover: rgb(107 29 46 / .09);
+  --control-border: #6B1D2E;
+  --viewer-bg: #EDE3D3;
+  --viewer-ink: #1C0A0F;
+  --viewer-border: rgb(107 29 46 / .22);
+  --page-edge: var(--cream);
+  --page-edge-2: #D9C4AB;
+  --folder-shadow: rgb(85 23 42 / .28);
+  --folder-shadow-deep: rgb(85 23 42 / .36);
+  --ground-shadow: rgb(85 23 42 / .30);
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E");
+  color-scheme: light;
+}
+
+/* Dark theme: the portfolio sets data-theme when embedded; standalone uses the system setting. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --desk: #1C0A0F;
+    --desk-light: rgb(217 139 139 / .14);
+    --cover: #55172A;
+    --lining: #2A0E15;
+    --ink: #F6EFE4;
+    --muted: rgb(217 139 139 / .9);
+    --accent: #BFDCA6;
+    --accent-glow: rgb(191 220 166 / .22);
+    --control-bg: transparent;
+    --control-bg-hover: rgb(191 220 166 / .12);
+    --control-border: #BFDCA6;
+    --viewer-bg: #55172A;
+    --viewer-ink: #F6EFE4;
+    --viewer-border: rgb(246 239 228 / .20);
+    --page-edge: #3A1019;
+    --page-edge-2: #2B0C13;
+    --folder-shadow: rgb(10 3 5 / .55);
+    --folder-shadow-deep: rgb(10 3 5 / .72);
+    --ground-shadow: rgb(10 3 5 / .70);
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --desk: #1C0A0F;
+  --desk-light: rgb(217 139 139 / .14);
+  --cover: #55172A;
+  --lining: #2A0E15;
+  --ink: #F6EFE4;
+  --muted: rgb(217 139 139 / .9);
+  --accent: #BFDCA6;
+  --accent-glow: rgb(191 220 166 / .22);
+  --control-bg: transparent;
+  --control-bg-hover: rgb(191 220 166 / .12);
+  --control-border: #BFDCA6;
+  --viewer-bg: #55172A;
+  --viewer-ink: #F6EFE4;
+  --viewer-border: rgb(246 239 228 / .20);
+  --page-edge: #3A1019;
+  --page-edge-2: #2B0C13;
+  --folder-shadow: rgb(10 3 5 / .55);
+  --folder-shadow-deep: rgb(10 3 5 / .72);
+  --ground-shadow: rgb(10 3 5 / .70);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  background: radial-gradient(circle at 20% 10%, var(--desk-light), transparent 60%) var(--desk);
+  font: 16px/1.5 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+button, summary { font: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Layout */
+main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-bottom: 24px;
+}
+
+.stage {
+  display: flex;
+  justify-content: center;
+  padding: clamp(24px, 5vh, 56px) 0 clamp(18px, 3.5vh, 40px);
+  overflow-x: clip;
+  overflow-y: visible;
+  touch-action: pan-y pinch-zoom;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.folder {
+  position: relative;
+  flex: none;
+  width: min(1100px, 94vw, calc((100vh - 190px) * 1.5));
+  width: min(1100px, 94vw, calc((100svh - 190px) * 1.5));
+  aspect-ratio: 3 / 2;
+  perspective: 4000px;       /* applies to the sheets, its direct children */
+  isolation: isolate;
+  transform-origin: 50% 50%;
+  will-change: transform;
+}
+
+/* Soft ground shadow under the folder: the cover when closed, the full spread when open. */
+.folder::before {
+  content: '';
+  position: absolute;
+  left: 49%;                /* the cover sits in the right half, shifted left by 25% */
+  right: 0;
+  bottom: -4%;
+  height: 14%;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at 50% 35%, var(--ground-shadow), transparent 72%);
+  transition: left 450ms ease, right 450ms ease;
+}
+
+.folder[data-state="open"]::before { left: 1%; right: 1%; }
+
+/* Embedded in the portfolio Certificates page.
+   The iframe must stay transparent. With color-scheme dark, Chrome paints the
+   iframe canvas #121212, which shows as a box on the portfolio desk. */
+:root.embedded { color-scheme: light; }
+.embedded, .embedded body { background: transparent; }
+.embedded main {
+  min-height: 0;
+  justify-content: flex-start;
+  padding-bottom: 4px;
+}
+.embedded .stage { padding: 8px 0 0; }
+.embedded .folder {
+  width: min(1100px, 92vw, calc(max(300px, 100svh - 106px) * 1.5));
+}
+
+.stage:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+
+/* Sheets and faces */
+.board, .sheet {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 50%;
+  height: 100%;
+}
+
+.sheet {
+  transform-origin: left center;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.face {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 0 6px 6px 0;
+  background:
+    var(--grain),
+    repeating-linear-gradient(45deg, rgb(246 239 228 / .026) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(-45deg, rgb(10 3 5 / .10) 0 1px, transparent 1px 3px),
+    var(--lining);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.face.back { transform: rotateY(180deg); border-radius: 6px 0 0 6px; }
+
+/* Page edges, visible on the right and bottom */
+.board {
+  z-index: 0;
+  border-radius: 0 6px 6px 0;
+  box-shadow:
+    3px 3px 0 var(--page-edge),
+    4px 4px 0 var(--page-edge-2),
+    7px 7px 0 var(--cover),
+    0 2px 3px var(--folder-shadow),
+    0 16px 22px -10px var(--folder-shadow),
+    0 34px 52px -14px var(--folder-shadow-deep);
+}
+
+/* Spine dip (56px) and shading while a sheet is in the air */
+.face::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(to right,
+      rgb(10 3 5 / .58) 0,
+      rgb(10 3 5 / .34) 10px,
+      rgb(10 3 5 / .12) 30px,
+      transparent 56px),
+    rgb(10 3 5 / calc(var(--lift, 0) * .3));
+}
+
+.face.back::after {
+  background:
+    linear-gradient(to left,
+      rgb(10 3 5 / .58) 0,
+      rgb(10 3 5 / .34) 10px,
+      rgb(10 3 5 / .12) 30px,
+      transparent 56px),
+    rgb(10 3 5 / calc(var(--lift, 0) * .3));
+}
+
+.cast {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 50%;
+  z-index: 50;               /* above resting sheets, below the moving one */
+  pointer-events: none;
+  opacity: var(--lift, 0);
+  background: linear-gradient(to right, rgb(10 3 5 / .30), transparent 180px);
+}
+
+.cast::before {              /* shadow on the left page, only when one is present */
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 100%;
+  width: 100%;
+  opacity: var(--left-page, 0);
+  background: linear-gradient(to left, rgb(10 3 5 / .30), transparent 180px);
+}
+
+/* Front cover */
+.title-page {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 22%;
+  border: 0;
+  width: 100%;
+  height: 100%;
+  color: var(--foil);
+  background:
+    var(--grain),
+    radial-gradient(circle at 22% 14%, rgb(217 139 139 / .24), transparent 58%),
+    linear-gradient(160deg, rgb(246 239 228 / .06), transparent 40%, rgb(10 3 5 / .22)),
+    var(--cover);
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-shadow: 0 1px 1px rgb(10 3 5 / .70);
+}
+
+/* Pressed foil corner detail: cream line outside, a thin pistachio line inside */
+.title-page::before {
+  content: '';
+  position: absolute;
+  inset: 14px;
+  border: 1px solid rgb(246 239 228 / .44);
+  border-radius: 3px;
+  pointer-events: none;
+}
+
+.title-page::after {
+  content: '';
+  position: absolute;
+  inset: 20px;
+  border: 1px solid rgb(191 220 166 / .24);
+  border-radius: 2px;
+  pointer-events: none;
+}
+
+.title-page strong {
+  font-size: clamp(30px, 4.2vw, 52px);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: .04em;
+}
+
+.title-page .owner {
+  margin-top: .35em;
+  font-size: clamp(18px, 2.1vw, 26px);
+  opacity: .95;
+}
+
+.title-page:focus-visible { outline-offset: -10px; }
+
+/* Sleeve: pale insert, certificate, plastic, gloss, seams */
+.sleeve {
+  position: absolute;
+  top: 3%;
+  bottom: 3%;
+  left: 14px;                /* 14px on each side makes a 28px spine */
+  right: 3%;
+}
+
+.back .sleeve { left: 3%; right: 14px; }
+
+.insert {
+  position: absolute;
+  inset: 6px;
+  background: var(--grain), var(--cream);
+  box-shadow: 0 0 0 1px rgb(28 10 15 / .16);
+}
+
+.paper {
+  position: absolute;
+  inset: 5%;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+
+.paper img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  min-width: 0;
+  min-height: 0;
+  width: auto;
+  height: auto;
+  box-shadow: 0 1px 2px rgb(28 10 15 / .3);
+  -webkit-user-drag: none;
+}
+
+.plastic {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;      /* clicks pass through to the certificate */
+  border: 1px solid rgb(246 239 228 / .38);
+  border-radius: 3px;
+  box-shadow:
+    0 0 0 1px rgb(28 10 15 / .10),
+    inset 0 0 0 1px rgb(28 10 15 / .07),
+    inset 1px 1px 0 rgb(246 239 228 / .20),
+    inset -1px -1px 0 rgb(28 10 15 / .08);
+  background:
+    linear-gradient(118deg,
+      transparent 30%, rgb(246 239 228 / .16) 43%,
+      rgb(246 239 228 / .05) 51%, transparent 62%)
+    calc(var(--p, 0) * 100%) 0 / 220% 100% no-repeat,
+    radial-gradient(120% 90% at 16% 6%, rgb(246 239 228 / .14), transparent 54%),
+    rgb(246 239 228 / .04);
+}
+
+.plastic::before {           /* heat-sealed seam: one thin, low-contrast line */
+  content: '';
+  position: absolute;
+  top: 8px;
+  bottom: 8px;
+  left: 6px;
+  width: 1px;
+  background: linear-gradient(to bottom,
+    transparent, rgb(28 10 15 / .22) 10%, rgb(28 10 15 / .22) 90%, transparent);
+  box-shadow: 1px 0 0 rgb(246 239 228 / .16);
+}
+
+.back .plastic::before { left: auto; right: 6px; box-shadow: -1px 0 0 rgb(246 239 228 / .16); }
+
+.plastic::after {            /* opening lip */
+  content: '';
+  position: absolute;
+  top: 5px;
+  left: 3px;
+  right: 3px;
+  height: 5px;
+  border-radius: 2px;
+  background: linear-gradient(to bottom,
+    rgb(246 239 228 / .85), rgb(246 239 228 / .30) 55%, rgb(10 3 5 / .20));
+  box-shadow: 0 1px 2px rgb(10 3 5 / .24);
+}
+
+/* Hint under the folder */
+.hint {
+  margin: 14px auto 0;
+  padding: 0 16px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.4;
+  text-wrap: pretty;
+}
+
+/* Controls, viewer */
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 10px;
+  padding: 0 12px;
+  font-size: 15px;
+}
+
+.controls p {
+  margin: 0;
+  min-width: 13ch;
+  text-align: center;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.controls button, #viewer button {
+  min-height: 48px;
+  padding: 0 28px;
+  border: 2px solid var(--control-border);
+  border-radius: 999px;
+  color: var(--control-border);
+  background: var(--control-bg);
+  font-weight: 500;
+  font-size: 16px;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, transform 120ms ease;
+}
+
+.controls button:hover:not(:disabled), #viewer button:hover {
+  background: var(--control-bg-hover);
+  box-shadow: 0 0 18px var(--accent-glow);
+}
+.controls button:active:not(:disabled) { transform: translateY(1px); }
+.controls button:disabled { opacity: .4; cursor: not-allowed; }
+
+.noscript {
+  max-width: 36rem;
+  margin: 16px auto 0;
+  padding: 0 16px;
+  text-align: center;
+  color: var(--muted);
+}
+
+#viewer {
+  max-width: 96vw;
+  max-height: 96vh;
+  border: 1px solid var(--viewer-border);
+  border-radius: 16px;
+  padding: 18px 18px 16px;
+  text-align: center;
+  color: var(--viewer-ink);
+  background: var(--viewer-bg);
+  box-shadow: 0 24px 80px rgb(10 3 5 / .5);
+}
+
+#viewer img {
+  display: block;
+  margin: 0 auto 12px;
+  max-width: 90vw;
+  max-height: 75vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  box-shadow: 0 1px 2px rgb(10 3 5 / .20);
+}
+
+#viewer p {
+  margin: 0 auto 14px;
+  max-width: 70ch;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+#viewer form { margin: 0; }
+#viewer::backdrop { background: rgb(28 10 15 / .82); }
+#viewer[open] { animation: forward 350ms ease-out; }
+#viewer[open]::backdrop { animation: dim 350ms ease-out; }
+
+@keyframes forward { from { opacity: 0; transform: scale(.85); } }
+@keyframes dim { from { background: rgb(28 10 15 / 0); } }
+
+/* Phones: one page fills the screen */
+@media (max-width: 699px) {
+  main { padding-bottom: 16px; }
+  .stage { padding: 28px 0 22px; }
+  .folder { width: 188vw; }
+  .embedded .stage { padding: 8px 0 0; }
+  .embedded .folder { width: min(1100px, 166vw, calc(max(300px, 100svh - 124px) * 1.5)); }
+  .embedded main { padding-bottom: 4px; }
+  .embedded .hint { margin-top: 12px; min-height: 2.8em; }
+  .controls { gap: 10px; }
+  .controls p { min-width: 0; flex: 1 1 auto; font-size: 14px; }
+  .controls button { padding: 0 18px; font-size: 15px; }
+  .title-page strong { font-size: clamp(34px, 10vw, 48px); }
+  .title-page .owner { font-size: clamp(20px, 5.5vw, 26px); }
+  .face::after {
+    background:
+      linear-gradient(to right,
+        rgb(10 3 5 / .55) 0,
+        rgb(10 3 5 / .30) 8px,
+        rgb(10 3 5 / .10) 24px,
+        transparent 44px),
+      rgb(10 3 5 / calc(var(--lift, 0) * .3));
+  }
+  .face.back::after {
+    background:
+      linear-gradient(to left,
+        rgb(10 3 5 / .55) 0,
+        rgb(10 3 5 / .30) 8px,
+        rgb(10 3 5 / .10) 24px,
+        transparent 44px),
+      rgb(10 3 5 / calc(var(--lift, 0) * .3));
+  }
+  .cast { background: linear-gradient(to right, rgb(10 3 5 / .28), transparent 130px); }
+  .cast::before { background: linear-gradient(to left, rgb(10 3 5 / .28), transparent 130px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #viewer[open], #viewer[open]::backdrop { animation: none; }
+  .controls button, #viewer button { transition: none; }
+}

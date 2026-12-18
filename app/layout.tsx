@@ -95,8 +95,8 @@ const jsonLd = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#f3ecf8' },
-    { media: '(prefers-color-scheme: dark)', color: '#0e0713' },
+    { media: '(prefers-color-scheme: light)', color: '#F6EFE4' },
+    { media: '(prefers-color-scheme: dark)', color: '#1C0A0F' },
   ],
   width: 'device-width',
   initialScale: 1,
@@ -110,6 +110,14 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" data-theme="dark" suppressHydrationWarning>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "(function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();",
+          }}
+        />
+      </head>
       <body className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable}`}>
         <script
           type="application/ld+json"

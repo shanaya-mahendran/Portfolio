@@ -131,11 +131,11 @@ export default function Home() {
     let width: number, height: number
     const particles: Particle[] = []
 
-    let accentRgb = '181, 136, 211'
+    let accentRgb = '191, 220, 166'
     const updateAccent = () => {
-      accentRgb = document.documentElement.getAttribute('data-theme') === 'light' 
-        ? '122, 60, 163' 
-        : '181, 136, 211'
+      accentRgb = document.documentElement.getAttribute('data-theme') === 'light'
+        ? '107, 29, 46'
+        : '191, 220, 166'
     }
     updateAccent()
     const themeObserver = new MutationObserver(updateAccent)
@@ -423,8 +423,8 @@ export default function Home() {
                       position: 'absolute', top: 12, right: 12, zIndex: 2,
                       padding: '4px 12px', borderRadius: '20px',
                       fontSize: '0.72rem', fontWeight: 700,
-                      background: 'rgba(14, 7, 19, 0.85)', color: 'var(--accent)',
-                      backdropFilter: 'blur(8px)', border: '1px solid rgba(181, 136, 211, 0.35)',
+                      background: 'rgba(var(--wine-rgb), 0.85)', color: 'var(--accent)',
+                      backdropFilter: 'blur(8px)', border: '1px solid rgba(var(--accent-rgb), 0.35)',
                       letterSpacing: '0.5px'
                     }}>
                       ⏳ {p.status}
@@ -534,7 +534,7 @@ export default function Home() {
               <button 
                 onClick={() => setModalData(null)}
                 aria-label="Close modal"
-                style={{ position: 'absolute', top: 16, right: 16, background: 'rgba(255,255,255,0.1)', border: 'none', borderRadius: '50%', padding: '8px', cursor: 'pointer', color: 'var(--text-primary)', zIndex: 10 }}
+                style={{ position: 'absolute', top: 16, right: 16, background: 'rgba(var(--overlay-rgb),0.1)', border: 'none', borderRadius: '50%', padding: '8px', cursor: 'pointer', color: 'var(--text-primary)', zIndex: 10 }}
               >
                 <X size={20} />
               </button>
@@ -549,7 +549,7 @@ export default function Home() {
                 
                 <h4 style={{ marginTop: '24px', marginBottom: '12px', fontFamily: 'var(--font-heading)' }}>Technologies Used</h4>
                 <div className="tech-list" style={{ marginBottom: '32px' }}>
-                  {modalData.tags.map(t => <span key={t} style={{ background: 'rgba(45, 212, 191, 0.1)', color: 'var(--accent)', borderColor: 'rgba(45, 212, 191, 0.2)' }}>{t}</span>)}
+                  {modalData.tags.map(t => <span key={t} style={{ background: 'rgba(var(--accent-rgb), 0.1)', color: 'var(--accent)', borderColor: 'rgba(var(--accent-rgb), 0.2)' }}>{t}</span>)}
                 </div>
                 
                 <div className="links" style={{ display: 'flex', gap: '16px' }}>

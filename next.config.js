@@ -2,6 +2,9 @@
 const nextConfig = {
   reactStrictMode: true,
   compress: true,
+  outputFileTracingIncludes: {
+    '/certificate-folder/[[...path]]': ['./certificate-folder/**/*'],
+  },
   images: {
     remotePatterns: [
       {

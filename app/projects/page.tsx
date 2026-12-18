@@ -430,16 +430,16 @@ export default function ProjectsPage() {
           </div>
 
           {/* PROJECTS UNDER PROGRESS */}
-          <div style={{ marginTop: '80px', paddingTop: '60px', borderTop: '1px solid rgba(181, 136, 211, 0.15)' }}>
+          <div style={{ marginTop: '80px', paddingTop: '60px', borderTop: '1px solid rgba(var(--accent-rgb), 0.15)' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '10px' }}>
               <span style={{
                 padding: '4px 14px',
                 borderRadius: '20px',
                 fontSize: '0.75rem',
                 fontWeight: 700,
-                background: 'rgba(139, 69, 186, 0.22)',
+                background: 'rgba(var(--accent-rgb), 0.22)',
                 color: 'var(--accent)',
-                border: '1px solid rgba(139, 69, 186, 0.4)',
+                border: '1px solid rgba(var(--accent-rgb), 0.4)',
                 letterSpacing: '0.5px',
                 display: 'inline-flex',
                 alignItems: 'center',
@@ -465,10 +465,10 @@ export default function ProjectsPage() {
                       position: 'absolute', top: 14, right: 14,
                       padding: '4px 14px', borderRadius: '20px',
                       fontSize: '0.72rem', fontWeight: 700,
-                      background: 'rgba(14, 7, 19, 0.85)',
+                      background: 'rgba(var(--wine-rgb), 0.85)',
                       color: 'var(--accent)',
                       backdropFilter: 'blur(8px)',
-                      border: '1px solid rgba(181, 136, 211, 0.35)',
+                      border: '1px solid rgba(var(--accent-rgb), 0.35)',
                       letterSpacing: '0.5px',
                       display: 'flex',
                       alignItems: 'center',

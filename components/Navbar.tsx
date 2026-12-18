@@ -41,6 +41,7 @@ export default function Navbar() {
     { href: '/', label: 'Home' },
     { href: '/about', label: 'About' },
     { href: '/education', label: 'Education' },
+    { href: '/certificates', label: 'Certificates' },
     { href: '/projects', label: 'Projects' },
     { href: '/arena', label: 'Arena' },
     { href: '/impact', label: 'Impact & SDGs' },
@@ -114,9 +115,11 @@ export default function Navbar() {
               onClick={toggleTheme} 
               aria-label="Toggle theme"
               style={{ 
-                background: 'rgba(255,255,255,0.05)', 
-                border: '1px solid var(--border-color)', 
-                padding: '8px', 
+                width: 44,
+                height: 44,
+                background: 'transparent',
+                border: '1px solid rgba(var(--overlay-rgb), 0.3)',
+                padding: 0,
                 borderRadius: '50%',
                 cursor: 'pointer',
                 color: 'var(--text-primary)',
@@ -157,7 +160,7 @@ export default function Navbar() {
             exit={{ opacity: 0 }}
             onClick={closeMobile}
             style={{
-              position: 'fixed', inset: 0, background: 'rgba(0,0,0,0.6)', 
+              position: 'fixed', inset: 0, background: 'rgba(var(--shadow-rgb),0.6)',
               backdropFilter: 'blur(4px)', zIndex: 999
             }}
           />

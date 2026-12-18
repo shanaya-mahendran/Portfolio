@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F6EFE4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1C0A0F" media="(prefers-color-scheme: dark)">
+  <title>Certificates · Shanaya Mahendran</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Source+Sans+3:wght@400;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1 class="sr-only">Certificates</h1>
+
+    <div class="stage" id="stage" tabindex="-1" aria-label="Certificate folder">
+      <div class="folder" id="folder"></div>
+    </div>
+
+    <p class="hint" id="hint" role="status">Click the cover to open the folder.</p>
+
+    <nav class="controls" aria-label="Folder controls">
+      <button type="button" id="prev">Previous</button>
+      <p id="status" aria-live="polite" aria-atomic="true"></p>
+      <button type="button" id="next">Next</button>
+    </nav>
+
+    <noscript>
+      <p class="noscript">This folder needs JavaScript to turn its pages.</p>
+    </noscript>
+  </main>
+
+  <dialog id="viewer" aria-labelledby="viewer-caption">
+    <img id="viewer-img" alt="">
+    <p id="viewer-caption"></p>
+    <form method="dialog"><button>Close</button></form>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="folder.js"></script>
+</body>
+</html>

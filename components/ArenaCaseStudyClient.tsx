@@ -71,7 +71,7 @@ export default function ArenaCaseStudyClient({ entry }: Props) {
               fontWeight: 600,
               padding: '6px 14px',
               borderRadius: '50px',
-              background: 'rgba(255, 255, 255, 0.04)',
+              background: 'rgba(var(--overlay-rgb), 0.04)',
               border: '1px solid var(--border-color)',
               transition: 'all 0.2s ease'
             }}
@@ -105,7 +105,7 @@ export default function ArenaCaseStudyClient({ entry }: Props) {
                 gap: '6px',
                 padding: '4px 14px',
                 borderRadius: '30px',
-                background: 'rgba(255, 255, 255, 0.06)',
+                background: 'rgba(var(--overlay-rgb), 0.06)',
                 border: '1px solid var(--border-color)',
                 fontSize: '0.8rem',
                 fontWeight: 600,
@@ -202,7 +202,7 @@ export default function ArenaCaseStudyClient({ entry }: Props) {
               <div style={{ fontSize: '0.75rem', fontFamily: 'var(--font-mono)', color: 'var(--text-muted)', textTransform: 'uppercase' }}>
                 Outcome Status
               </div>
-              <div style={{ fontSize: '0.98rem', fontWeight: 600, color: isPodium ? '#fbbf24' : isFinalist ? '#60a5fa' : isAttempt ? '#f87171' : '#a78bfa', marginTop: '4px' }}>
+              <div style={{ fontSize: '0.98rem', fontWeight: 600, color: isPodium ? 'var(--warn)' : isFinalist ? 'var(--warn)' : isAttempt ? 'var(--warn)' : 'var(--accent)', marginTop: '4px' }}>
                 {entry.outcomeStatus}
               </div>
             </div>
@@ -240,7 +240,7 @@ export default function ArenaCaseStudyClient({ entry }: Props) {
             overflow: 'hidden',
             marginBottom: '60px',
             border: '1px solid var(--border-color)',
-            boxShadow: '0 20px 50px rgba(0,0,0,0.5)'
+            boxShadow: '0 20px 50px rgba(var(--shadow-rgb),0.5)'
           }}
         >
           <Image
@@ -254,7 +254,7 @@ export default function ArenaCaseStudyClient({ entry }: Props) {
             style={{
               position: 'absolute',
               inset: 0,
-              background: 'linear-gradient(to top, rgba(14, 7, 19, 0.9) 0%, rgba(14, 7, 19, 0.2) 60%, transparent 100%)'
+              background: 'linear-gradient(to top, rgba(var(--wine-rgb), 0.9) 0%, rgba(var(--wine-rgb), 0.2) 60%, transparent 100%)'
             }}
           />
           <div
@@ -276,9 +276,9 @@ export default function ArenaCaseStudyClient({ entry }: Props) {
                   fontFamily: 'var(--font-mono)',
                   padding: '5px 12px',
                   borderRadius: '50px',
-                  background: 'rgba(14, 7, 19, 0.85)',
+                  background: 'rgba(var(--wine-rgb), 0.85)',
                   backdropFilter: 'blur(10px)',
-                  border: '1px solid rgba(255, 255, 255, 0.2)',
+                  border: '1px solid rgba(var(--overlay-rgb), 0.2)',
                   color: 'var(--text-primary)'
                 }}
               >
@@ -308,10 +308,10 @@ export default function ArenaCaseStudyClient({ entry }: Props) {
             style={{
               padding: '32px',
               marginBottom: '28px',
-              borderLeft: '4px solid #f59e0b'
+              borderLeft: '4px solid var(--warn)'
             }}
           >
-            <h3 style={{ fontSize: '1.1rem', marginBottom: '10px', color: '#fbbf24' }}>
+            <h3 style={{ fontSize: '1.1rem', marginBottom: '10px', color: 'var(--warn)' }}>
               High-Level Briefing
             </h3>
             <p style={{ fontSize: '1.02rem', lineHeight: '1.75', color: 'var(--text-secondary)' }}>
@@ -342,7 +342,7 @@ export default function ArenaCaseStudyClient({ entry }: Props) {
               style={{
                 padding: '24px',
                 borderRadius: 'var(--radius)',
-                background: 'rgba(255, 255, 255, 0.02)',
+                background: 'rgba(var(--overlay-rgb), 0.02)',
                 border: '1px solid var(--border-color)'
               }}
             >
@@ -363,11 +363,11 @@ export default function ArenaCaseStudyClient({ entry }: Props) {
               style={{
                 padding: '24px',
                 borderRadius: 'var(--radius)',
-                background: 'rgba(239, 68, 68, 0.04)',
-                border: '1px solid rgba(239, 68, 68, 0.25)'
+                background: 'rgba(var(--warn-rgb), 0.04)',
+                border: '1px solid rgba(var(--warn-rgb), 0.25)'
               }}
             >
-              <h4 style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.95rem', color: '#f87171', marginBottom: '14px' }}>
+              <h4 style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.95rem', color: 'var(--warn)', marginBottom: '14px' }}>
                 <Flame size={16} />                 Open Risks & Pressure Factors
               </h4>
               <ul style={{ paddingLeft: '18px', display: 'flex', flexDirection: 'column', gap: '10px', color: 'var(--text-secondary)', fontSize: '0.88rem' }}>
@@ -478,7 +478,7 @@ export default function ArenaCaseStudyClient({ entry }: Props) {
                     style={{
                       padding: '6px 14px',
                       borderRadius: '8px',
-                      background: 'rgba(255, 255, 255, 0.05)',
+                      background: 'rgba(var(--overlay-rgb), 0.05)',
                       border: '1px solid var(--border-color)',
                       fontSize: '0.85rem',
                       fontFamily: 'var(--font-mono)',
@@ -522,7 +522,7 @@ export default function ArenaCaseStudyClient({ entry }: Props) {
                   style={{
                     padding: '14px 18px',
                     borderRadius: '8px',
-                    background: 'rgba(255, 255, 255, 0.02)',
+                    background: 'rgba(var(--overlay-rgb), 0.02)',
                     border: '1px solid var(--border-color)',
                     fontSize: '0.9rem',
                     color: 'var(--text-secondary)',
@@ -556,7 +556,7 @@ export default function ArenaCaseStudyClient({ entry }: Props) {
                     gap: '6px',
                     background: 'none',
                     border: 'none',
-                    color: copiedCode ? '#34d399' : 'var(--text-secondary)',
+                    color: copiedCode ? 'var(--accent)' : 'var(--text-secondary)',
                     cursor: 'pointer',
                     fontSize: '0.78rem'
                   }}
@@ -571,7 +571,7 @@ export default function ArenaCaseStudyClient({ entry }: Props) {
               <div
                 style={{
                   padding: '12px 16px',
-                  background: 'rgba(255, 255, 255, 0.02)',
+                  background: 'rgba(var(--overlay-rgb), 0.02)',
                   borderTop: '1px solid var(--border-color)',
                   fontSize: '0.82rem',
                   color: 'var(--text-muted)'
@@ -601,13 +601,13 @@ export default function ArenaCaseStudyClient({ entry }: Props) {
           <div className="retro-grid">
             {/* What Worked */}
             <div className="retro-col retro-success">
-              <h3 style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '1.15rem', color: '#34d399' }}>
+              <h3 style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '1.15rem', color: 'var(--accent)' }}>
                 <CheckCircle2 size={20} /> What Worked
               </h3>
               <ul className="retro-list">
                 {entry.retrospective.whatWorked.map((item, i) => (
                   <li key={i}>
-                    <span style={{ color: '#34d399', fontWeight: 700 }}>✓</span>
+                    <span style={{ color: 'var(--accent)', fontWeight: 700 }}>✓</span>
                     <span>{item}</span>
                   </li>
                 ))}
@@ -616,13 +616,13 @@ export default function ArenaCaseStudyClient({ entry }: Props) {
 
             {/* What Broke / Failed */}
             <div className="retro-col retro-failed">
-              <h3 style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '1.15rem', color: '#f87171' }}>
+              <h3 style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '1.15rem', color: 'var(--warn)' }}>
                 <XCircle size={20} /> What Still Needs Work
               </h3>
               <ul className="retro-list">
                 {entry.retrospective.whatFailed.map((item, i) => (
                   <li key={i}>
-                    <span style={{ color: '#f87171', fontWeight: 700 }}>✕</span>
+                    <span style={{ color: 'var(--warn)', fontWeight: 700 }}>✕</span>
                     <span>{item}</span>
                   </li>
                 ))}
@@ -712,7 +712,7 @@ export default function ArenaCaseStudyClient({ entry }: Props) {
               style={{
                 padding: '16px 20px',
                 borderRadius: '8px',
-                background: 'rgba(255, 255, 255, 0.03)',
+                background: 'rgba(var(--overlay-rgb), 0.03)',
                 border: '1px solid var(--border-color)',
                 fontSize: '0.95rem',
                 fontWeight: 600,
