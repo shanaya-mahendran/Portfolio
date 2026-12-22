@@ -592,415 +592,564 @@ export const ARENA_ENTRIES: ArenaEntry[] = [
     }
   },
   {
-    slug: 'civiclens',
-    title: 'CivicLens',
+    slug: 'sdg-sprints-2026',
+    title: 'SDG Sprints 2026',
     event: 'SDG Sprints 2026 | Stage 02',
     year: '2026',
-    category: 'ATTEMPT',
-    outcome: 'Stage 02 – In Progress',
-    outcomeStatus: 'Submitted',
+    category: 'FINALIST',
+    outcome: 'Proceeding to Stage 03 (Top 10)',
+    outcomeStatus: 'Finalist',
     role: 'Team Member',
     teamName: 'Legacy Aurora',
-    sprintDuration: 'SDG Sprints 2026 Stage 02',
-    synopsis: 'An AI-assisted civic reporting and tracking platform for Sri Lanka that helps citizens report local infrastructure issues and gives councils tools to validate, group, prioritize, and resolve them transparently.',
-    keyTheme: 'Accountable local services and stronger civic participation (SDG 16).',
+    sprintDuration: 'Stage 02; advancing to Stage 03',
+    synopsis: 'Legacy Aurora is proceeding to Stage 03 among the Top 10 with four solution proposals: CivicLens for civic reporting, DigiEdu for offline digital learning, EcoChain Lanka for community recycling, and SkillLink Lanka for informal-worker services.',
+    keyTheme: 'Four SDG-aligned proposals for civic services, digital learning, circular recovery, and decent work.',
     image: 'https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=1000&auto=format&fit=crop&q=80',
     heroImage: 'https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=1400&auto=format&fit=crop&q=85',
-    tags: ['Civic Technology', 'Public Services', 'Computer Vision', 'PostGIS', 'SDG 16'],
+    tags: ['SDG Sprints 2026', 'CivicLens', 'DigiEdu', 'EcoChain Lanka', 'SkillLink Lanka', 'Stage 03', 'Top 10'],
     verificationLinks: [],
     challenge: {
-      briefing: 'The proposal describes a broken feedback loop between citizens and local authorities: reports are fragmented across informal channels, citizens cannot reliably track resolution, and councils lack a structured way to triage and publicly demonstrate performance.',
-      formalStatement: 'Create a low-friction public-service reporting and tracking platform that helps local authorities act on citizen reports and makes progress visible.',
+      briefing: 'Legacy Aurora prepared four Stage 02 solution proposals addressing civic-service accountability, offline digital literacy, recycling coordination, and verification and access for informal workers.',
+      formalStatement: 'Advance four distinct concepts that apply digital tools to public services, equitable learning, circular material recovery, and decent work.',
       sprintConstraints: {
-        timeLimit: 'SDG Sprints 2026 Stage 02',
+        timeLimit: 'Stage 02; proceeding to Stage 03 among the Top 10 teams',
         constraints: [
-          'Citizen reporting is designed to work through a web-first PWA without requiring an app download.',
-          'Computer vision is proposed to validate and categorize issue photos; PostGIS groups duplicate reports into shared tickets.',
-          'Public scorecards and SLA escalation are proposed to support accountability and follow-through.'
+          'The entry comprises four distinct proposal concepts, not one shared deployed platform.',
+          'Each solution considers practical access constraints such as intermittent connectivity, low-cost devices, or participation without a smartphone.',
+          'External integrations, projected outcomes, and proposed technologies are not represented as completed deployments.'
         ],
         pressureFactors: [
-          'The proposal depends on local-authority partnership and access to operational workflows.',
-          'Image classification, geospatial deduplication, and response-time targets are proposed capabilities, not reported pilot results.'
+          'Civic reporting and service workflows depend on local-authority participation and transparent case handling.',
+          'Education, recycling, and informal-worker concepts must account for language, privacy, verification, and digital-access needs.',
+          'The shared competition status is Top 10 proceeding to Stage 03; it does not mean the four concepts are completed products.'
         ]
       }
     },
     leadership: {
       title: 'Team Member',
       responsibilities: [
-        'Contributed to Legacy Aurora’s CivicLens proposal for SDG Sprints 2026.',
-        'Worked on a concept for citizen reporting, council case management, and public accountability.'
+        'Contributed to Legacy Aurora proposals for all four SDG Sprints Stage 02 solutions.',
+        'Worked across concepts for civic reporting, offline digital learning, verified recycling, and informal-worker services.'
       ],
       highPressureDecisions: [
         {
-          dilemma: 'How can councils avoid handling many reports about the same public issue as separate cases?',
-          decision: 'Propose PostGIS-based clustering that combines nearby reports into a shared master ticket.',
-          rationale: 'A single ticket with community support signals is intended to reduce duplicate triage and make prioritization clearer.'
+          dilemma: 'How can CivicLens turn duplicate reports into useful council work without losing public visibility?',
+          decision: 'Propose geospatial grouping into shared tickets with status tracking, escalation, and public scorecards.',
+          rationale: 'The service concept links citizen reports to accountable follow-through instead of treating reports as isolated submissions.'
         },
         {
-          dilemma: 'How can citizens see whether reports lead to action?',
-          decision: 'Include report tracking, SLA escalation, and public council scorecards in the proposed service.',
-          rationale: 'The proposal treats visible follow-through as central to rebuilding trust, not just collecting complaints.'
+          dilemma: 'How can DigiEdu and EcoChain serve people with limited connectivity or device access?',
+          decision: 'Propose offline learning on-device and QR-sticker access to recycling pickups without requiring a household phone number.',
+          rationale: 'Both concepts are designed around existing access constraints rather than assuming continuous app and data use.'
+        },
+        {
+          dilemma: 'How can SkillLink build trust without excluding experienced workers who lack formal credentials?',
+          decision: 'Propose tiered verification combining work evidence and community endorsements with formal checks where available.',
+          rationale: 'Multiple evidence levels recognize practical experience while keeping the source of each verification visible.'
         }
       ]
     },
     solution: {
-      summary: 'CivicLens proposes a web-first civic service with photo validation and issue categorization, geospatial duplicate grouping, council ticket workflows, SLA escalation, and public performance scorecards.',
-      stack: ['Next.js 14', 'Tailwind CSS', 'shadcn/ui', 'FastAPI', 'PostgreSQL', 'PostGIS', 'Redis', 'Celery', 'YOLOv8-nano or TensorFlow Lite', 'Mapbox GL JS or Leaflet', 'AWS S3 or MinIO'],
-      architectureOverview: 'The proposal separates a Next.js PWA for citizens, administrators, and public maps from a FastAPI application layer and PostgreSQL/PostGIS data services. Redis and Celery are proposed for caching and background processing, with image storage and computer-vision inference used to validate reports and support routing and escalation.',
+      summary: 'One Stage 02 entry covering CivicLens, DigiEdu, EcoChain Lanka, and SkillLink Lanka. The four proposals address civic reporting, offline digital literacy, QR-verified recycling, and a verified informal-worker marketplace.',
+      stack: [],
+      architectureOverview: 'These are four separate proposed systems with different technical designs, not one shared application. CivicLens proposes a web-first civic reporting PWA and council workflow; DigiEdu proposes offline lesson delivery and progress sync; EcoChain Lanka proposes household and collector pickup coordination; SkillLink Lanka proposes worker verification, communication, and payment workflows. Their technologies and third-party integrations remain proposals, not claims of deployed systems.',
       dataPipelines: [
-        'A citizen submits a location-aware issue report and optional image through the browser-based PWA.',
-        'Computer vision is proposed to validate the image, identify the issue category, and estimate severity.',
-        'PostGIS checks for nearby reports and merges duplicates into a master ticket.',
-        'Council workflows track assignment, status changes, service deadlines, and escalation.',
-        'Aggregated resolution and response metrics feed public accountability scorecards.'
+        'CivicLens: citizen reports and optional images are proposed for validation, geospatial duplicate grouping, council ticketing, SLA escalation, and public service reporting.',
+        'DigiEdu: learners download lessons, complete offline quizzes and simulations, save progress locally, and sync when connected; trainers receive workshop resources.',
+        'EcoChain Lanka: households request pickups, nearby collectors are matched, QR codes or PINs verify collection, and recycler pricing informs routes and recovery records.',
+        'SkillLink Lanka: workers submit identity and skill evidence, customers discover nearby providers, and masked communication, proposed escrow, ratings, and dispute support connect the service lifecycle.'
       ]
     },
     retrospective: {
       whatWorked: [
-        'The proposal connects citizen-facing reporting with council workflows and public accountability.',
-        'It identifies app-download friction and duplicate case handling as core design constraints.',
-        'The roadmap distinguishes a core reporting MVP from later intelligence and pilot stages.'
+        'The four proposals cover distinct community needs while sharing attention to access, trust, and practical workflows.',
+        'Each concept connects a digital interaction to an operational process such as council response, trainer support, verified collection, or completed work.',
+        'The proposals distinguish planned capabilities and integrations from verified deployment outcomes.'
       ],
       whatFailed: [
-        'CivicLens is presented as a proposal; the document describes a future pilot and does not report a live council deployment or measured outcomes.'
+        'All four are proposal-stage concepts; the supplied material does not report completed deployments or measured impact.',
+        'Several concepts depend on external partners or integrations, including councils, credential providers, and payment services, that would need validation.'
       ],
       engineeringTakeaways: [
-        'Treat duplicate reports as a shared service case while preserving community interest in its resolution.',
-        'Design low-bandwidth, no-download access for occasional users.',
-        'Validate computer-vision and escalation workflows with local authorities before describing targets as results.'
+        'Design for real access constraints such as offline use, low-end devices, language preferences, and non-smartphone participation.',
+        'Make verification, status tracking, and responsibility visible wherever a service crosses between people and institutions.',
+        'Treat proposed integrations and impact targets as hypotheses until tested with partners and users.'
       ]
     },
     deepDive: {
-      title: 'From Citizen Report to Public Accountability',
-      subtitle: 'A proposed service loop for local infrastructure issues',
-      description: 'CivicLens links a citizen’s report to council action and visible progress through validation, spatial clustering, ticket tracking, and aggregated service metrics.',
+      title: 'Four Solutions Advancing Together',
+      subtitle: 'Legacy Aurora proposals for SDG Sprints 2026 Stage 02',
+      description: 'The combined entry brings four distinct concepts into one competition story, from public-service reporting and digital learning to circular recovery and informal work.',
       components: [
         {
-          name: 'Report validation',
-          metricOrDetail: 'Computer-vision image review',
-          notes: 'The proposed pipeline filters irrelevant images and categorizes infrastructure issues.'
+          name: 'CivicLens',
+          metricOrDetail: 'Civic reporting and council accountability',
+          notes: 'A web-first reporting concept with computer-vision report validation, PostGIS duplicate clustering, council tickets, SLA escalation, and public scorecards. Proposed tools include Next.js, FastAPI, PostgreSQL/PostGIS, Redis, and Celery.'
         },
         {
-          name: 'Duplicate handling',
-          metricOrDetail: 'PostGIS spatial clustering',
-          notes: 'Reports within the proposal’s 25-meter radius are candidates for a shared master ticket.'
+          name: 'DigiEdu',
+          metricOrDetail: 'Offline-first bilingual digital learning',
+          notes: 'A rural and estate-community learning PWA with Sinhala and Tamil lessons, audio, quizzes, guided simulations, and trainer resources. Proposed tools include Workbox, service workers, IndexedDB, FastAPI, and PostgreSQL/Supabase.'
         },
         {
-          name: 'Service accountability',
-          metricOrDetail: 'SLA escalation and public scorecards',
-          notes: 'The concept makes ticket status and council response measures visible to residents.'
+          name: 'EcoChain Lanka',
+          metricOrDetail: 'QR-verified community recycling',
+          notes: 'A network connecting households, informal collectors, scrap yards, and brands through pickup verification, routing, local pricing, and recovery reporting. Proposed tools include Next.js PWA, FastAPI, PostGIS, OpenStreetMap/OSRM, and IndexedDB.'
+        },
+        {
+          name: 'SkillLink Lanka',
+          metricOrDetail: 'Verified marketplace for informal trades',
+          notes: 'A mobile-first worker portfolio and service marketplace proposing tiered verification, masked communication, LankaQR escrow, ratings, and dispute support. Proposed tools include Next.js PWA, FastAPI, PostgreSQL/PostGIS, WebSockets, and WebRTC.'
         }
       ],
-      highlightCallout: 'CivicLens is a Stage 02 proposal by Legacy Aurora for SDG Sprints 2026.'
+      highlightCallout: 'Legacy Aurora is among the Top 10 teams proceeding to Stage 03.'
     }
   },
   {
-    slug: 'digiedu',
-    title: 'DigiEdu',
-    event: 'SDG Sprints 2026 | Stage 02',
+    slug: 'heros',
+    title: 'HEROS',
+    event: 'Artemia | IEEE WIE Student Branch Affinity Group, University of Sri Jayewardenepura',
     year: '2026',
     category: 'ATTEMPT',
-    outcome: 'Stage 02 – In Progress',
-    outcomeStatus: 'Submitted',
+    outcome: 'Reached Round 2',
+    outcomeStatus: 'Did Not Advance',
     role: 'Team Member',
-    teamName: 'Legacy Aurora',
-    sprintDuration: 'SDG Sprints 2026 Stage 02',
-    synopsis: 'An offline-first digital literacy and train-the-trainer PWA for rural and estate communities in Sri Lanka, with Sinhala and Tamil lessons, practical simulations, and resources for community trainers.',
-    keyTheme: 'Accessible digital learning and reduced inequalities (SDGs 4 and 10).',
-    image: 'https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1000&auto=format&fit=crop&q=80',
-    heroImage: 'https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1400&auto=format&fit=crop&q=85',
-    tags: ['Digital Literacy', 'Offline-First PWA', 'Sinhala and Tamil', 'Train-the-Trainer', 'SDGs 4 and 10'],
+    teamName: 'HungryBeast',
+    teamSize: '3 members',
+    sprintDuration: 'November 2026',
+    synopsis: 'HEROS (Her Empowerment, Resilience & Safety Operating System) proposes a community-powered women’s safety ecosystem connecting users to verified, trained nearby Safe Points, with incident reporting, safety maps, assistance requests, and institutional insights.',
+    keyTheme: 'Women’s safety through trusted local support and community intelligence.',
+    image: 'https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=1000&auto=format&fit=crop&q=80',
+    heroImage: 'https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=1400&auto=format&fit=crop&q=85',
+    tags: ['Women’s Safety', 'Community Support', 'Safe Points', 'Safety Intelligence', 'Artemia'],
     verificationLinks: [],
     challenge: {
-      briefing: 'The proposal identifies data affordability, unreliable connectivity, language barriers, and limited trainer resources as barriers to practical digital-skills learning in rural and estate communities.',
-      formalStatement: 'Deliver localized digital literacy lessons that can be downloaded once, used offline, and supported by community trainers.',
+      briefing: 'The proposal identifies a gap between a person feeling unsafe and receiving practical nearby help. Existing safety tools often depend on an SOS message to a distant contact or service, while incidents and repeated hotspots remain disconnected from local support.',
+      formalStatement: 'Design a community-powered safety ecosystem that connects women to verified, trained nearby venues and turns anonymized reports into actionable community safety information.',
       sprintConstraints: {
-        timeLimit: 'SDG Sprints 2026 Stage 02',
+        timeLimit: 'November 2026 competition phases',
         constraints: [
-          'The proposed PWA is designed to download a small content bundle and work offline afterward.',
-          'Lessons cover government e-services, digital financial literacy, workplace fundamentals, and device safety.',
-          'Sinhala and Tamil interfaces, audio narration, quizzes, guided simulations, and trainer materials are part of the concept.'
+          'The concept links assistance requests to verified Safe Points with staff training, written response protocols, and periodic compliance review.',
+          'The proposed mobile experience includes safety maps, incident reporting, Safe Point discovery, journey monitoring, and support resources.',
+          'The proposal describes a complete UI/UX concept and clickable prototype for a mobile app and institutional dashboard.'
         ],
         pressureFactors: [
-          'The proposal targets budget Android devices and intermittent connectivity.',
-          'Offline progress and synchronization must remain reliable across periods without network access.'
+          'Safe Point participation must be verified and maintained; venue registration alone is not represented as a guarantee of safety.',
+          'Risk levels and AI-generated insights are presented as decision support with confidence and reasons, not as a promise of safety.',
+          'Community reports require validation and corroboration to limit false or misleading map signals.'
         ]
       }
     },
     leadership: {
       title: 'Team Member',
       responsibilities: [
-        'Contributed to Legacy Aurora’s DigiEdu proposal for SDG Sprints 2026.',
-        'Worked on an offline-first learning concept for learners and community trainers.'
+        'Contributed to the HEROS proposal as part of the three-member HungryBeast team.',
+        'Worked on a concept for locally accessible assistance and community-powered safety intelligence.'
       ],
       highPressureDecisions: [
         {
-          dilemma: 'How can learners continue lessons when mobile data is unavailable or unaffordable?',
-          decision: 'Propose a downloadable PWA that caches lessons and stores progress locally for later synchronization.',
-          rationale: 'The learning experience is designed around the connectivity conditions of the intended communities.'
+          dilemma: 'How can safety support move beyond sharing a location after an emergency begins?',
+          decision: 'Connect the user’s assistance request to nearby Safe Points whose staff are verified and trained to follow a response protocol.',
+          rationale: 'The concept focuses on connecting digital alerts to physical local support, while requiring ongoing partner checks.'
         },
         {
-          dilemma: 'How can digital-skills content work for learners with different language and literacy needs?',
-          decision: 'Include Sinhala and Tamil support, voice narration, short lessons, quizzes, and guided practice simulations.',
-          rationale: 'Multiple learning formats reduce reliance on English-heavy text and continuous video streaming.'
+          dilemma: 'How can a safety map communicate useful risk information without promising that a place or route is safe?',
+          decision: 'Show risk levels, confidence, and reasons as visible decision support, and use corroboration and validation for reports.',
+          rationale: 'The proposal explicitly avoids presenting AI or community data as a silent guarantee of safety.'
         }
       ]
     },
     solution: {
-      summary: 'DigiEdu proposes a low-bandwidth PWA for practical digital skills, with offline micro-lessons, quizzes, simulated e-service tasks, audio narration, learner progress, and trainer resources.',
-      stack: ['Next.js 14', 'Progressive Web App', 'Workbox', 'Service Workers', 'IndexedDB', 'Dexie.js', 'FastAPI', 'PostgreSQL', 'Supabase', 'Sanity.io or Strapi'],
-      architectureOverview: 'The proposed Next.js PWA stores lesson content in the Cache API and learner progress in IndexedDB, using service workers for offline access and synchronization. When connectivity returns, a FastAPI service and PostgreSQL-backed platform support progress sync, analytics, content management, and trainer dashboards.',
+      summary: 'HEROS proposes a mobile safety app and institutional dashboard connecting users with verified Safe Points, community incident reporting and heatmaps, journey monitoring, and broader wellbeing and opportunity resources.',
+      stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'PostGIS', 'MapLibre', 'OpenStreetMap', 'Gemini API', 'Figma', 'FigJam'],
+      architectureOverview: 'The proposed mobile app presents a live safety map, nearby Safe Points, and a low-stress assistance flow. A partner dashboard supports institutions and city authorities with safety intelligence. The concept lists Next.js, Tailwind CSS, TypeScript, Supabase with PostgreSQL/PostGIS, MapLibre/OpenStreetMap, and Gemini API as its conceptual stack; its described competition deliverables are design artifacts and a clickable prototype.',
       dataPipelines: [
-        'Learners download the PWA and lesson content while temporarily online.',
-        'Lessons, quizzes, and simulations run locally without a network connection.',
-        'Progress and quiz results are saved on-device and queued for synchronization.',
-        'The app syncs learner progress and completion records when connectivity returns.',
-        'Trainer resources and dashboards support community-led workshops and tracking.'
+        'Users view the safety map and request help from a nearby verified Safe Point.',
+        'The selected venue receives an assistance request and follows its staff response protocol.',
+        'A trusted contact can be alerted when the user opts in.',
+        'Anonymized incident reports contribute to community safety maps and institutional insights.',
+        'AI-generated risk information is displayed with confidence and rationale for human interpretation.'
       ]
     },
     retrospective: {
       whatWorked: [
-        'The proposal targets practical digital tasks and community trainers rather than assuming continuous online access.',
-        'Offline content, Sinhala and Tamil support, and audio narration are considered together.',
-        'The roadmap separates a proof of concept, MVP, field testing, and wider distribution.'
+        'The proposal frames safety as access to nearby support, not only live location tracking or an SOS button.',
+        'It treats Safe Point verification, staff training, and ongoing compliance as necessary parts of the service.',
+        'The concept includes safeguards against treating AI risk estimates or community reports as guarantees.'
       ],
       whatFailed: [
-        'DigiEdu is presented as a proposal; the document describes planned field testing and impact targets, not measured deployments.'
+        'HungryBeast reached Round 2 of Artemia but was not selected for the Final.',
+        'The proposal describes a planned clickable prototype and pilot activities; it does not report a live Safe Point network or deployed service.'
       ],
       engineeringTakeaways: [
-        'Offline-first learning requires local persistence and explicit synchronization behavior.',
-        'Test language rendering, audio playback, and performance on entry-level Android devices.',
-        'Treat user, lesson, and trainer targets as goals until verified through field pilots.'
+        'Connect digital alerts to operationally prepared local responders, and make partner readiness visible.',
+        'Present safety intelligence with uncertainty and explanation rather than as an assurance.',
+        'Test high-stress flows with intended users and validate community-report safeguards before real-world use.'
       ]
     },
     deepDive: {
-      title: 'Digital Learning That Works Offline',
-      subtitle: 'A community-supported PWA for practical skills',
-      description: 'DigiEdu proposes an offline learning loop: download concise lessons, practice on-device, save progress locally, and synchronize when a connection becomes available.',
+      title: 'From Safety Alerts to Local Support',
+      subtitle: 'A proposed community response network for women',
+      description: 'HEROS centers the safety journey on finding prepared nearby support, then uses privacy-aware incident information to help communities and institutions understand recurring needs.',
       components: [
         {
-          name: 'Offline learning',
-          metricOrDetail: 'Lessons and quizzes stored on-device',
-          notes: 'The proposal uses service-worker caching and IndexedDB for learning without continuous connectivity.'
+          name: 'SafeConnect',
+          metricOrDetail: 'Verified Safe Points',
+          notes: 'Participating venues are proposed to verify and train staff and follow a written response protocol, with periodic compliance review.'
         },
         {
-          name: 'Localized instruction',
-          metricOrDetail: 'Sinhala and Tamil with audio',
-          notes: 'Voice narration and low-literacy-friendly interfaces support learners who need more than text-only lessons.'
+          name: 'HERGUARD',
+          metricOrDetail: 'Incident reporting and heatmaps',
+          notes: 'Reports contribute to an anonymized community safety layer, with validation and corroboration safeguards.'
         },
         {
-          name: 'Trainer support',
-          metricOrDetail: 'Guides and progress tracking',
-          notes: 'Community trainers receive lesson plans, workshop materials, and proposed learner progress tools.'
+          name: 'SafeJourney',
+          metricOrDetail: 'Journey monitoring and assistance',
+          notes: 'The proposed journey flow includes nearby Safe Point discovery, route context, and assistance requests.'
+        },
+        {
+          name: 'Visible AI decision support',
+          metricOrDetail: 'Risk, confidence, and reasons',
+          notes: 'The proposal says AI insights should explain their confidence and rationale and never be presented as a guarantee of safety.'
         }
       ],
-      highlightCallout: 'DigiEdu is a Stage 02 proposal by Legacy Aurora for SDG Sprints 2026.'
+      highlightCallout: 'HungryBeast reached Round 2 but did not advance to the Final.'
     }
   },
   {
-    slug: 'ecochain-lanka',
-    title: 'EcoChain Lanka',
-    event: 'SDG Sprints 2026 | Stage 02',
+    slug: 'exportready-ai',
+    title: 'ExportReady AI',
+    event: 'DevFest 2026 | Track 4: Future of Work',
     year: '2026',
     category: 'ATTEMPT',
-    outcome: 'Stage 02 – In Progress',
-    outcomeStatus: 'Submitted',
-    role: 'Team Member',
-    teamName: 'Legacy Aurora',
-    sprintDuration: 'SDG Sprints 2026 Stage 02',
-    synopsis: 'A proposed peer-to-peer waste collection and recycling network that connects households, informal collectors, scrap yards, and brands through QR-verified pickups, local pricing, and auditable recovery data.',
-    keyTheme: 'Circular material recovery, sustainable communities, and decent work (SDGs 8, 11, 12, and 13).',
-    image: 'https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=1000&auto=format&fit=crop&q=80',
-    heroImage: 'https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=1400&auto=format&fit=crop&q=85',
-    tags: ['Recycling', 'Peer-to-Peer Network', 'Informal Collectors', 'QR Verification', 'SDGs 8, 11, 12, and 13'],
+    outcome: 'Not Selected',
+    outcomeStatus: 'Did Not Advance',
+    role: 'Full-Stack Developer',
+    teamName: 'HungryBeasts',
+    sprintDuration: 'December 10, 2026',
+    synopsis: 'A proposed shipment workspace for small Sri Lankan exporters that extracts document values with page-level evidence, checks consistency with deterministic rules, and tracks issues through a readiness hand-off pack.',
+    keyTheme: 'Human-reviewed AI document readiness for small exporters.',
+    image: 'https://images.unsplash.com/photo-1494412519320-aa613dfb7738?w=1000&auto=format&fit=crop&q=80',
+    heroImage: 'https://images.unsplash.com/photo-1494412519320-aa613dfb7738?w=1400&auto=format&fit=crop&q=85',
+    tags: ['Export Readiness', 'Document AI', 'Future of Work', 'Human Review', 'DevFest 2026'],
     verificationLinks: [],
     challenge: {
-      briefing: 'The proposal describes fragmented recycling logistics, limited digital tracking, unpredictable material supply, and a need for auditable recovery data, while recognizing informal collectors as an existing community resource.',
-      formalStatement: 'Coordinate household pickups, independent collectors, scrap yards, and corporate recovery reporting without building a new fleet or requiring household phone numbers.',
+      briefing: 'Small exporters assemble shipment packs from multiple documents that repeat buyer, goods, quantity, package, weight, and reference data. Manual comparisons can miss conflicts until the pack reaches a forwarder, bank, or buyer, creating correction and re-issue work.',
+      formalStatement: 'Propose a human-reviewed workspace that helps small Sri Lankan exporters prepare a complete, internally consistent shipment document pack before hand-off.',
       sprintConstraints: {
-        timeLimit: 'SDG Sprints 2026 Stage 02',
+        timeLimit: 'DevFest 2026 competition, December 10, 2026',
         constraints: [
-          'The proposal uses existing independent collectors and their vehicles instead of a platform-owned fleet.',
-          'Pickup verification uses visual confirmation with one-time QR codes or PINs, without scales or specialized hardware.',
-          'Households can use a PWA or static QR sticker without providing a phone number.'
+          'Extracted values are paired with page-level evidence so reviewers can check the source document.',
+          'Deterministic code compares shared shipment facts; AI is proposed for reading documents and explaining discrepancies.',
+          'Evaluation targets use synthetic packs and are hypotheses to test, not measured product results.'
         ],
         pressureFactors: [
-          'The proposed workflow must work for participants with different device access and intermittent connectivity.',
-          'Recycling quantities and pickup verification require fraud controls while avoiding expensive equipment.'
+          'The proposal must make document conflicts and their source evidence understandable to human reviewers.',
+          'AI extraction errors and disagreement between independent reading paths should be visible for review.',
+          'The concept is an internal readiness aid, not legal, customs, tariff, or clearance advice.'
         ]
       }
     },
     leadership: {
-      title: 'Team Member',
+      title: 'Full-Stack Developer',
       responsibilities: [
-        'Contributed to Legacy Aurora’s EcoChain Lanka proposal for SDG Sprints 2026.',
-        'Worked on a concept linking household pickup requests, collector workflows, recycler pricing, and recovery records.'
+        'Contributed to the ExportReady AI proposal as a Full-Stack Developer on team HungryBeasts.',
+        'Worked on the proposed shipment-document workspace and its review-to-handoff workflow.'
       ],
       highPressureDecisions: [
         {
-          dilemma: 'How can pickup verification work without buying scales or specialized collection hardware?',
-          decision: 'Propose visual verification with a one-time QR code or PIN, with GPS-stamped collector confirmation.',
-          rationale: 'The design aims to make the workflow inexpensive while including expiry, repeat-pickup limits, and audit checks.'
+          dilemma: 'How can the system compare documents without trusting generative AI to make exact consistency decisions?',
+          decision: 'Use AI to read and explain document content, then perform exact cross-document comparisons in deterministic code.',
+          rationale: 'Separating extraction from comparison makes mismatches traceable and keeps the checks reproducible.'
         },
         {
-          dilemma: 'How can a digital recycling service include households without smartphones and protect personal privacy?',
-          decision: 'Support static household QR stickers and avoid collecting household phone numbers.',
-          rationale: 'The proposal reduces digital access and privacy barriers while still recording verified collection activity.'
+          dilemma: 'How can the proposal avoid presenting document readiness as regulatory or customs approval?',
+          decision: 'Define ExportReady AI as an internal readiness tool and keep the final review and decision with people.',
+          rationale: 'The proposal explicitly excludes legal, customs, tariff, and clearance advice.'
         }
       ]
     },
     solution: {
-      summary: 'EcoChain Lanka proposes a four-sided marketplace for households, independent collectors, scrap yards, and corporate brands, using QR-verified pickup records, collector routing, dynamic local pricing, and aggregated recovery data.',
-      stack: ['Next.js PWA', 'FastAPI', 'PostgreSQL', 'PostGIS', 'Supabase', 'OpenStreetMap', 'Leaflet', 'OSRM', 'Python qrcode', 'BarcodeDetector API', 'Service Workers', 'IndexedDB', 'WebSockets'],
-      architectureOverview: 'A household PWA records pickup requests and issues one-time QR codes or PINs. Collector tools provide offline-capable routes and verification. FastAPI and PostgreSQL/PostGIS manage requests, spatial matching, transactions, and pricing, while scrap yards publish daily prices and anonymized recovery records support proposed EPR reporting.',
+      summary: 'ExportReady AI proposes a per-shipment workspace to extract fields from export documents with page evidence, run deterministic cross-document checks, manage discrepancies, and prepare a readiness report and CHA hand-off pack.',
+      stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'Gemini API', 'OCR and PDF parsing', 'Cloud Run'],
+      architectureOverview: 'The proposed system stores shipment documents, extracts structured values with source-page evidence, compares related fields using deterministic rules, and routes discrepancies to human review. Gemini and a separate text-layer or OCR path are proposed to expose extraction disagreements. The stack and evaluation goals are proposal-stage designs, not claims of a deployed implementation.',
       dataPipelines: [
-        'A household records recyclable material and requests a pickup through the PWA or a QR sticker workflow.',
-        'The system matches nearby collectors and supports route grouping using spatial data.',
-        'A collector verifies the pickup using an expiring QR code or PIN and location confirmation.',
-        'Verified activity updates pickup records and the household points ledger.',
-        'Scrap-yard prices inform collector choices; aggregated transactions support proposed recovery and EPR reporting.'
+        'An exporter creates a shipment and uploads its invoice, packing list, purchase order, draft transport document, and applicable certificates.',
+        'Document-reading paths extract shipment fields and retain page-level evidence for reviewer verification.',
+        'Deterministic checks compare shared facts and identify mismatches or missing information.',
+        'Reviewers resolve issues and track pack readiness before generating a hand-off report for a Customs House Agent.',
+        'A synthetic test set is proposed to measure planted-mismatch detection, false alerts, field accuracy, and review time.'
       ]
     },
     retrospective: {
       whatWorked: [
-        'The proposal builds on existing informal collectors instead of assuming a new logistics fleet.',
-        'Privacy and low-cost access are treated as part of the service design, including QR stickers and no household phone-number collection.',
-        'The concept connects pickup verification with dynamic pricing and downstream recovery reporting.'
+        'The proposal separates probabilistic document reading from deterministic comparison and human decisions.',
+        'Page-level evidence and visible extraction disagreements give reviewers a way to verify important values.',
+        'The evaluation plan distinguishes targets and hypotheses from measured results.'
       ],
       whatFailed: [
-        'EcoChain Lanka is presented as a proposal; the document describes a future pilot and targets rather than verified collection or income outcomes.'
+        'HungryBeasts was not selected in the DevFest 2026 competition.',
+        'The submitted work is a project proposal and implementation plan; it does not establish a deployed product or validated performance.'
       ],
       engineeringTakeaways: [
-        'Include offline collector workflows and non-smartphone access in the core design.',
-        'Balance simple verification with expiry, location checks, and audit controls.',
-        'Label projected recycling, income, and EPR figures as targets until pilot data confirms them.'
+        'Keep extracted values linked to the source page so humans can verify them.',
+        'Use deterministic rules for exact comparisons and reserve AI for tasks that need interpretation.',
+        'Report false alerts and reviewer workload alongside detection targets when evaluating document systems.'
       ]
     },
     deepDive: {
-      title: 'A Privacy-Aware Recycling Network',
-      subtitle: 'Connecting collection to verified recovery data',
-      description: 'EcoChain Lanka proposes a lightweight coordination layer that uses existing collectors and QR-based confirmation to connect household material with local recyclers and auditable downstream records.',
+      title: 'Evidence-Linked Document Readiness',
+      subtitle: 'A proposal for exporter-side shipment checks',
+      description: 'ExportReady AI moves document comparisons earlier in the shipment workflow, showing reviewers what conflicts and where each extracted value came from.',
       components: [
         {
-          name: 'Household access',
-          metricOrDetail: 'PWA or static QR sticker',
-          notes: 'The proposal supports households without a smartphone and avoids collecting phone numbers.'
+          name: 'Shipment Truth Ledger',
+          metricOrDetail: 'Shared shipment facts',
+          notes: 'The proposal represents document values as claims and resolves conflicts against a designated source of truth.'
         },
         {
-          name: 'Pickup verification',
-          metricOrDetail: 'One-time QR code or PIN',
-          notes: 'Collector confirmation is paired with expiry, repeat-pickup limits, and location checks.'
+          name: 'Dual-path extraction',
+          metricOrDetail: 'AI plus text-layer or OCR',
+          notes: 'Disagreement between the reading paths is treated as a flag for review rather than silently resolved.'
         },
         {
-          name: 'Local market coordination',
-          metricOrDetail: 'Collector routes and scrap-yard prices',
-          notes: 'Spatial routing and daily price broadcasts are proposed to help connect supply with nearby buyers.'
+          name: 'Root-cause routing',
+          metricOrDetail: 'Actionable discrepancy review',
+          notes: 'The workspace aims to identify which document needs correction instead of only reporting that two values differ.'
+        },
+        {
+          name: 'Paperless Pack Preflight',
+          metricOrDetail: 'Completeness and legibility checks',
+          notes: 'The proposed preflight checks pack completeness, document order, legibility, and visible signature evidence before hand-off.'
         }
       ],
-      highlightCallout: 'EcoChain Lanka is a Stage 02 proposal by Legacy Aurora for SDG Sprints 2026.'
+      highlightCallout: 'The DevFest proposal was not selected. Its performance targets remain hypotheses to test.'
     }
   },
   {
-    slug: 'skilllink-lanka',
-    title: 'SkillLink Lanka',
-    event: 'SDG Sprints 2026 | Stage 02',
+    slug: 'coolnest',
+    title: 'CoolNest',
+    event: 'NEXUS 2026 Ideathon | Intelligent & Digital Warehouse Innovation Challenge | Rotaract Club of University of Moratuwa',
     year: '2026',
-    category: 'ATTEMPT',
-    outcome: 'Stage 02 – In Progress',
-    outcomeStatus: 'Submitted',
-    role: 'Team Member',
+    category: 'FINALIST',
+    outcome: 'Top 6 Finalist',
+    outcomeStatus: 'Finalist',
+    role: 'Team Lead',
     teamName: 'Legacy Aurora',
-    sprintDuration: 'SDG Sprints 2026 Stage 02',
-    synopsis: 'A secure mobile-first marketplace and verified skill portfolio for informal tradespeople in Sri Lanka, connecting workers with customers through identity and skill checks, protected communication, payments, and dispute resolution.',
-    keyTheme: 'Decent work and reduced inequalities for informal workers (SDGs 8 and 10).',
-    image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1000&auto=format&fit=crop&q=80',
-    heroImage: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1400&auto=format&fit=crop&q=85',
-    tags: ['Informal Workers', 'Skills Marketplace', 'Digital Trust', 'LankaQR', 'SDGs 8 and 10'],
+    sprintDuration: 'Round 1: November 2026; Round 2: December 1-14, 2026',
+    synopsis: 'A warehouse decision-layer proposal that estimates produce batch shelf life, prioritizes crop-compatible storage and dispatch, and coordinates cooling around spoilage risk and electricity tariffs.',
+    keyTheme: 'Nature-inspired, shelf-life-aware cold-chain operations and energy management.',
+    image: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=1000&auto=format&fit=crop&q=80',
+    heroImage: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=1400&auto=format&fit=crop&q=85',
+    tags: ['Warehouse Innovation', 'Cold Chain', 'Post-Harvest Loss', 'Nature-Inspired Control', 'NEXUS 2026'],
     verificationLinks: [],
     challenge: {
-      briefing: 'The proposal identifies a trust gap affecting informal tradespeople and customers: workers lack portable proof of skills and income, while consumers have limited ways to verify providers, communicate safely, or resolve disputes.',
-      formalStatement: 'Create a secure marketplace that connects customers and tradespeople while supporting worker verification, private communication, protected transactions, and accountability.',
+      briefing: 'The NEXUS challenge asks teams to combine intelligent digital technology with strategies learned from nature to rethink warehouse operations. CoolNest focuses on temperature-sensitive storage for perishable produce, where batch spoilage risk, crop compatibility, fixed cooling, and electricity tariffs interact.',
+      formalStatement: 'Design a decision layer for cold rooms that estimates remaining shelf life from crop and temperature history, prioritizes safe storage and dispatch, and coordinates cooling while respecting crop temperature limits and tariff periods.',
       sprintConstraints: {
-        timeLimit: 'SDG Sprints 2026 Stage 02',
+        timeLimit: 'Round 1 proposal window in November 2026; Round 2 ran December 1-14, 2026',
         constraints: [
-          'The proposal targets skilled informal trades such as masonry, carpentry, electrical work, plumbing, tiling, and painting.',
-          'Worker access is designed for low digital literacy through voice-first Sinhala and Tamil onboarding and app-free SMS links.',
-          'Identity and skill checks, masked communication, LankaQR escrow, ratings, and dispute resolution are proposed as one closed-loop service.'
+          'The proposal treats its representative warehouse and shared-room profiles as assumptions, not audited facility data.',
+          'Crop-specific safe temperature bands and ethylene compatibility are hard constraints for storage and slotting.',
+          'Round 2 validation is framed as reproducible simulation; proposed KPI results are hypotheses, not field measurements.'
         ],
         pressureFactors: [
-          'The concept must serve workers with entry-level devices, limited digital confidence, or changing phone access.',
-          'Identity, payment, and communication safeguards must protect both customers and workers across multi-day jobs.'
+          'Cooling demand must balance produce quality and safety limits against time-of-use electricity prices.',
+          'Honeybee-inspired threshold diversity is a testable control design, not a claim that biological behavior directly solves refrigeration.',
+          'The system is designed to work alongside existing warehouse systems and spreadsheets through CSV input and output.'
         ]
       }
     },
     leadership: {
-      title: 'Team Member',
+      title: 'Team Lead',
       responsibilities: [
-        'Contributed to Legacy Aurora’s SkillLink Lanka proposal for SDG Sprints 2026.',
-        'Worked on a concept for verified worker portfolios and safer service transactions.'
+        'Led Legacy Aurora’s CoolNest entry for the NEXUS 2026 Ideathon.',
+        'Directed the proposal around batch-level shelf-life estimates, crop-compatible storage, and tariff-aware cooling control.'
       ],
       highPressureDecisions: [
         {
-          dilemma: 'How can customers evaluate workers without excluding experienced tradespeople who lack formal certificates?',
-          decision: 'Propose tiered verification that combines work evidence, community endorsements, and formal TVEC/NVQ checks where available.',
-          rationale: 'Multiple verification pathways recognize practical experience while distinguishing the level of evidence.'
+          dilemma: 'How can dispatch prioritize produce at risk instead of following arrival order alone?',
+          decision: 'Estimate remaining shelf life from crop and temperature history, then propose earliest-expiry-first slotting and picking with crop-compatibility rules.',
+          rationale: 'Risk-based dispatch addresses batch deterioration while safe temperature bands and ethylene compatibility remain hard constraints.'
         },
         {
-          dilemma: 'How can users communicate and transact without exposing workers’ and customers’ personal contact details?',
-          decision: 'Route communication through masked in-app chat and voice, with proposed LankaQR escrow and dispute support.',
-          rationale: 'Keeping trust and transaction steps within the platform is presented as a core safety and accountability mechanism.'
+          dilemma: 'How can cooling respond to changing spoilage risk without ignoring energy tariffs or product safety?',
+          decision: 'Use diverse honeybee-inspired response thresholds across cooling zones, shift the thresholds with tariff periods, and let hard safety limits override cost.',
+          rationale: 'The proposal makes threshold diversity and tariff shifting testable while explicitly preserving a safety override.'
         }
       ]
     },
     solution: {
-      summary: 'SkillLink Lanka proposes a mobile-first service marketplace with geospatial discovery, tiered identity and skill verification, masked chat and voice, LankaQR escrow, and dispute resolution.',
-      stack: ['Next.js PWA', 'FastAPI', 'PostgreSQL', 'PostGIS', 'Cloudflare R2 or AWS S3', 'WebSockets', 'WebRTC', 'LankaQR / LankaPay API', 'NIC OCR and e-KYC', 'TVEC / NVQ verification', 'SMS gateway'],
-      architectureOverview: 'The proposed PWA supports worker portfolios and customer discovery. FastAPI handles matching, booking, WebSocket chat, and payment orchestration, with PostgreSQL/PostGIS for jobs and geospatial queries. Object storage holds portfolio media, while WebRTC, one-time SMS links, identity checks, skill verification, and LankaQR escrow are proposed to support protected end-to-end transactions.',
+      summary: 'CoolNest proposes a warehouse decision layer combining temperature-history shelf-life estimates, crop-compatible slotting and picking, and decentralized cooling-zone controls influenced by batch risk and time-of-use tariffs.',
+      stack: [],
+      architectureOverview: 'The Round 1 proposal planned a Python simulator using NumPy, pandas, and SciPy, a Streamlit dashboard, CSV integration, and pytest. It describes these as planned Round 2 tools; the supplied documents do not verify which implementation components were completed. The simulator plan compares six policies on identical random seeds and reports simulation results under stated assumptions, not field measurements.',
       dataPipelines: [
-        'Workers create profiles through voice-assisted onboarding, work evidence, and identity checks.',
-        'Customer requests are matched to nearby workers using geospatial search and verified skill information.',
-        'Masked chat and voice support booking coordination without exposing personal numbers.',
-        'LankaQR-linked escrow is proposed to hold payment against job progress and completion.',
-        'Ratings and dispute workflows contribute to worker accountability and a portable verified portfolio.'
+        'Record crop, quantity, harvest time, ripeness, and temperature history for each batch.',
+        'Estimate remaining shelf life from crop parameters and accumulated temperature exposure.',
+        'Recommend storage zones and dispatch order while checking safe temperature bands and ethylene compatibility.',
+        'Use batch risk and tariff periods as inputs to distributed cooling-zone thresholds, with safety limits overriding cost.',
+        'Compare baseline and CoolNest policies through reproducible warehouse scenarios and sensitivity tests.'
       ]
     },
     retrospective: {
       whatWorked: [
-        'The proposal addresses discovery, verification, communication, payment, and dispute resolution as one trust workflow.',
-        'Tiered evidence allows both community-validated experience and formal credentials to contribute to worker profiles.',
-        'Voice-first onboarding and one-time SMS links consider workers with lower digital access.'
+        'The proposal connects batch-level spoilage risk to storage, dispatch, and cooling decisions rather than treating them as separate problems.',
+        'It identifies assumptions, evidence limitations, and the difference between simulation results and real-world measurements.',
+        'The honeybee analogy is translated into a testable diversity-of-thresholds control mechanism, with a simpler ablation for comparison.'
       ],
       whatFailed: [
-        'SkillLink Lanka is presented as a proposal; integrations with identity, TVEC/NVQ, and payment services are proposed rather than confirmed as operational.'
+        'The Round 1 proposal uses assumed warehouse profiles and planned simulator scenarios; it does not report audited operating data or field results.',
+        'The proposed spoilage and energy-savings targets remain hypotheses that depend on calibrated crop data, actual tariffs, and available cooling capacity.'
       ],
       engineeringTakeaways: [
-        'Trust-sensitive marketplaces need clear verification levels and transparent evidence sources.',
-        'Privacy controls should cover communication and transactions, not just profile data.',
-        'Validate external payment and credential integrations before treating them as implemented capabilities.'
+        'Keep temperature safety and crop compatibility as hard constraints when optimizing storage and energy cost.',
+        'Compare nature-inspired controllers with simpler baselines and ablations before claiming an advantage.',
+        'Label simulation assumptions and targets clearly, and calibrate them with operator data before deployment.'
       ]
     },
     deepDive: {
-      title: 'Verified Skills and Safer Service Transactions',
-      subtitle: 'A closed-loop marketplace concept for informal trades',
-      description: 'SkillLink Lanka proposes linking worker discovery to evidence of skills, protected communication, and payment handling so that both parties have accountability throughout a job.',
+      title: 'Shelf-Life-Aware Cold-Room Decisions',
+      subtitle: 'A proposal connecting produce risk to storage and cooling',
+      description: 'CoolNest links each batch’s predicted remaining life to compatible storage placement, dispatch priority, and a cooling response that adapts to both risk and tariff period.',
       components: [
         {
-          name: 'Tiered skill verification',
-          metricOrDetail: 'Community and TVEC/NVQ pathways',
-          notes: 'The proposal distinguishes self-submitted evidence, community endorsements, and formal credential checks.'
+          name: 'Shelf-life engine',
+          metricOrDetail: 'Temperature-history Q10 model',
+          notes: 'The proposal estimates cumulative deterioration from crop-specific parameters and changing temperature, and calls for sensitivity testing where parameters are uncertain.'
         },
         {
-          name: 'Protected communication',
-          metricOrDetail: 'Masked chat and WebRTC voice',
-          notes: 'The platform is designed to avoid exposing personal phone numbers between customers and workers.'
+          name: 'Crop-aware slotting and picking',
+          metricOrDetail: 'Remaining-life priority',
+          notes: 'Shorter-life batches are prioritized while safe temperature bands and separation of ethylene-producing and ethylene-sensitive crops are enforced.'
         },
         {
-          name: 'Transaction safeguards',
-          metricOrDetail: 'LankaQR escrow and dispute support',
-          notes: 'Payment protection and dispute resolution are proposed as part of the service flow.'
+          name: 'Honeybee-inspired zone agents',
+          metricOrDetail: 'Diverse response thresholds',
+          notes: 'Distributed cooling stages respond progressively to batch risk; tariff periods shift the response, while safety limits override cost.'
+        },
+        {
+          name: 'Reproducible policy simulator',
+          metricOrDetail: 'Six proposed policy comparisons',
+          notes: 'The Round 1 plan proposes identical scenario seeds, a simpler-controller ablation, sensitivity tests, and explicit reporting of simulation assumptions.'
         }
       ],
-      highlightCallout: 'SkillLink Lanka is a Stage 02 proposal by Legacy Aurora for SDG Sprints 2026.'
+      highlightCallout: 'Legacy Aurora reached the Top 6 finalist stage of the NEXUS 2026 Ideathon.'
+    }
+  },
+  {
+    slug: 'startline',
+    title: 'StartLine',
+    event: 'SpiritX 2.0 | First Round Proposal | MoraSpirit, University of Moratuwa',
+    year: '2026',
+    category: 'ATTEMPT',
+    outcome: 'Proposal Submitted',
+    outcomeStatus: 'Submitted',
+    role: 'Team Lead',
+    teamName: 'Legacy Aurora',
+    teamSize: '3 members',
+    sprintDuration: 'Proposal submitted December 3, 2026',
+    synopsis: 'An offline-first Athlete Passport proposal for Sri Lankan school and university sport, combining referral-based screening, event heat-risk guidance, heat-exposure tracking, and longitudinal performance records for talent discovery.',
+    keyTheme: 'Athlete safety, heat preparedness, and equitable talent identification.',
+    image: 'https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1000&auto=format&fit=crop&q=80',
+    heroImage: 'https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1400&auto=format&fit=crop&q=85',
+    tags: ['Athlete Safety', 'Heat Risk', 'Athlete Passport', 'Offline-First', 'Sports Technology'],
+    verificationLinks: [],
+    challenge: {
+      briefing: 'StartLine addresses two problems the proposal identifies in school sport: health and heat risks around strenuous events, and promising athletes from less-resourced schools being overlooked. The proposal notes that its incident evidence is based on reported cases rather than a complete national registry.',
+      formalStatement: 'Propose a low-cost, offline-first athlete record that supports pre-event referral screening, locally calibrated heat actions, and fairer visibility of athlete development without making medical diagnoses.',
+      sprintConstraints: {
+        timeLimit: 'SpiritX 2.0 First Round proposal submission; submitted December 3, 2026',
+        constraints: [
+          'The proposal targets children and young athletes, so guardian consent and separation of health answers from performance records are core requirements.',
+          'Screening is a referral trigger, not a diagnosis or proof that an athlete is safe; a green result means no listed flags were found.',
+          'The planned mobile workflow must work offline and support paper forms, low-data synchronization, and Sinhala, Tamil, and English.'
+        ],
+        pressureFactors: [
+          'Heat thresholds need review and local calibration with medical and meteorological advisers rather than copying foreign cut-offs.',
+          'Event organisers should see only operational screening status, not clinical answers.',
+          'Talent shortlists must avoid public named rankings of children and remain limited to authorized, consenting recipients.'
+        ]
+      }
+    },
+    leadership: {
+      title: 'Team Lead',
+      responsibilities: [
+        'Led Legacy Aurora’s StartLine proposal for SpiritX 2.0.',
+        'Coordinated a concept that links athlete safety workflows with long-term, equitable talent identification.'
+      ],
+      highPressureDecisions: [
+        {
+          dilemma: 'How can screening help organizers respond to risk without implying that an app can certify a student as medically safe?',
+          decision: 'Use questionnaire outcomes as referral triggers, state the limits of a green result, and keep clinical details visible only to authorized reviewers.',
+          rationale: 'The proposal positions StartLine as decision support, never diagnosis or clearance.'
+        },
+        {
+          dilemma: 'How can event heat guidance be useful in Sri Lankan conditions without misapplying overseas thresholds?',
+          decision: 'Propose locally reviewed heat tiers using weather data where available, with on-site thermometer and hygrometer readings for pilot comparison.',
+          rationale: 'Local calibration and medical and meteorological review are required before the thresholds can guide event decisions.'
+        },
+        {
+          dilemma: 'How can the passport surface talent without exposing children or rewarding only already well-resourced schools?',
+          decision: 'Use improvement and district or zone context for restricted shortlists, with consent and no public named leaderboard.',
+          rationale: 'The proposed approach aims to make progress visible while limiting health-data exposure and unequal access.'
+        }
+      ]
+    },
+    solution: {
+      summary: 'StartLine proposes three core modules: referral-based pre-participation screening, event heat-risk guidance with acclimatization tracking, and an Athlete Passport for results and standard field tests. Talent shortlists are designed for authorized officers, not public rankings.',
+      stack: [],
+      architectureOverview: 'The proposal plans an Android app built with React Native and local SQLite for offline screening, heat flags, and data entry; printable forms support schools with limited devices. A REST service using Node.js or Python and PostgreSQL would sync records. Weather data could come from the Department of Meteorology or an open API, with manual thermometer and hygrometer readings as a fallback. These are proposed design choices, not a claim of a deployed application.',
+      dataPipelines: [
+        'A parent and student complete a short screening questionnaire; flagged answers trigger medical referral and are separated from organizer-facing status.',
+        'Event heat guidance combines forecast conditions or manually entered readings with locally reviewed actions such as added water and shade breaks, schedule changes, or postponement.',
+        'The passport tracks heat-exposed sessions and flags athletes in their first 14 days of exposure, with extra caution during the first days.',
+        'Authorized staff enter meet results and standard field tests on-device or on paper, then sync when connectivity returns.',
+        'With appropriate consent, improvement and district or zone context support restricted talent shortlists; clinical answers are not shared with talent officers.'
+      ]
+    },
+    retrospective: {
+      whatWorked: [
+        'The proposal connects athlete safety and talent development through one longitudinal record while keeping their data access separate.',
+        'Offline operation, paper fallback, multilingual support, and on-site heat readings reflect resource and connectivity constraints.',
+        'Medical review, local heat calibration, consent, and the limits of screening are treated as first-order design requirements.'
+      ],
+      whatFailed: [
+        'The submitted document is a proposal and does not report a deployed prototype, school pilot, or measured safety outcomes.',
+        'Medical thresholds, heat tiers, data-protection obligations, and operational partners require expert review and validation before pilot use.'
+      ],
+      engineeringTakeaways: [
+        'Health-related decision support must communicate uncertainty and never present a screening result as medical clearance.',
+        'Separate sensitive health data from operational and performance records, especially when working with minors.',
+        'Build offline and paper workflows into the core design when serving schools with uneven device and network access.'
+      ]
+    },
+    deepDive: {
+      title: 'Safety-First Athlete Passport',
+      subtitle: 'A proposal connecting event safety with athlete development',
+      description: 'StartLine links pre-event referral screening and heat preparedness with a private record of results and field tests, so athlete development can be seen over time without making medical claims.',
+      components: [
+        {
+          name: 'Pre-participation screening',
+          metricOrDetail: 'Green, amber, or red referral flags',
+          notes: 'A parent-supported questionnaire highlights answers that need medical review. It does not diagnose, and a green result means only that no listed flags were found.'
+        },
+        {
+          name: 'Event heat-risk guidance',
+          metricOrDetail: 'Locally reviewed action tiers',
+          notes: 'Forecast heat, humidity, and sun conditions inform plain-language event actions, with local medical and meteorological review and manual readings for calibration.'
+        },
+        {
+          name: 'Heat-exposure counter',
+          metricOrDetail: 'First 14 days of exposure',
+          notes: 'The proposed passport records heat-exposed sessions and highlights early exposure days for additional caution.'
+        },
+        {
+          name: 'Athlete Passport',
+          metricOrDetail: 'Results, field tests, and restricted shortlists',
+          notes: 'Performance records support improvement and district or zone context for authorized talent officers, while clinical answers remain separate and named child rankings are not public.'
+        }
+      ],
+      highlightCallout: 'Legacy Aurora submitted the StartLine proposal to SpiritX 2.0 on December 3, 2026.'
     }
   },
 ]

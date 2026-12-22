@@ -57,6 +57,34 @@ This file provides the complete, unabridged plain-text knowledge base for Shanay
 - **Description**: A future mobility concept combining eVTOL, MagLev, autonomous rapid transit, HyperTube, and GetIn shared pods with a journey timeline, live radar map, traveler hazard reporting, Oracle AI insights, simulated monsoon rerouting, and accessible text directions.
 - **Technology**: HTML5, CSS3, JavaScript, Canvas 2D, MapLibre GL JS, Web Audio API, Progressive Web App.
 
+### HEROS | Artemia
+- **Status**: Reached Round 2; not selected for the Final
+- **Team**: HungryBeast, three members
+- **Category**: Women’s Safety / Community Support
+- **Description**: A proposal for a community-powered safety ecosystem connecting users to verified, trained nearby Safe Points, with assistance requests, incident reporting, safety maps, and institutional insights. It is a concept and prototype proposal, not a deployed service.
+- **Proposed technology**: Next.js, TypeScript, Tailwind CSS, Supabase, PostgreSQL/PostGIS, MapLibre, OpenStreetMap, and Gemini API.
+
+### ExportReady AI | DevFest 2026, Track 4: Future of Work
+- **Status**: Competition date December 10, 2026; not selected
+- **Role**: Full-Stack Developer, HungryBeasts
+- **Category**: Export Documentation / Human-Reviewed AI
+- **Description**: A proposed per-shipment workspace for small Sri Lankan exporters. It extracts document values with page-level evidence, compares shared facts using deterministic rules, tracks discrepancies, and prepares a readiness report and CHA hand-off pack. This is a proposal, not a claim of a deployed product.
+- **Proposed technology**: Next.js, TypeScript, Tailwind CSS, Supabase/PostgreSQL, Gemini API, OCR/PDF parsing, and Cloud Run.
+
+### CoolNest | NEXUS 2026 Ideathon
+- **Status**: Top 6 Finalist
+- **Role**: Team Lead, Legacy Aurora
+- **Category**: Intelligent and Digital Warehouse Innovation / Cold Chain
+- **Description**: A proposal for a warehouse decision layer that estimates produce batch shelf life from crop and temperature history, prioritizes compatible storage and dispatch, and coordinates cooling around batch risk and electricity tariffs. Round 1 describes planned simulation work; its targets are hypotheses, not field measurements.
+- **Proposed tools**: Python, NumPy, pandas, SciPy, Streamlit, CSV integration, and pytest.
+
+### StartLine | SpiritX 2.0
+- **Status**: Proposal submitted December 3, 2026
+- **Role**: Team Lead, Legacy Aurora, University of Moratuwa
+- **Category**: Athlete Safety / Sports Technology / Talent Development
+- **Description**: An offline-first Athlete Passport proposal for school and university sport, combining referral-based pre-participation screening, locally reviewed event heat guidance, heat-exposure tracking, and longitudinal results for restricted talent shortlists. It is decision support, not diagnosis or medical clearance.
+- **Proposed technology**: React Native Android app, local SQLite, printable forms, REST API using Node.js or Python, PostgreSQL, weather inputs, and manual thermometer/hygrometer fallback.
+
 ### PathfinderAI | InnovaX 1.0
 - **Status**: Proposal submitted
 - **Role**: Team Member, Legacy Aurora
@@ -64,33 +92,15 @@ This file provides the complete, unabridged plain-text knowledge base for Shanay
 - **Description**: A proposed B2B2C platform using adaptive roleplay interviews and job simulations to provide advisory competency scorecards for employers and actionable practice feedback for candidates. The proposal keeps hiring decisions under human control and describes multilingual support and privacy safeguards.
 - **Proposed technology**: Next.js, React, Tailwind CSS, shadcn/ui, FastAPI, Node.js, LangGraph, OpenAI or Gemini APIs, ChromaDB, and PostgreSQL.
 
-### CivicLens | SDG Sprints 2026 Stage 02
-- **Status**: Stage 02 in progress; proposal by Legacy Aurora
-- **Role**: Team Member
-- **Category**: Civic Technology / SDG 16
-- **Description**: A web-first civic reporting concept for Sri Lanka that proposes computer-vision report validation, PostGIS duplicate clustering, council ticket workflows, SLA escalation, and public service scorecards.
-- **Proposed technology**: Next.js 14, FastAPI, PostgreSQL/PostGIS, Redis, Celery, computer vision, and object storage.
-
-### DigiEdu | SDG Sprints 2026 Stage 02
-- **Status**: Stage 02 in progress; proposal by Legacy Aurora
-- **Role**: Team Member
-- **Category**: Digital Literacy / SDGs 4 and 10
-- **Description**: An offline-first digital literacy and train-the-trainer PWA for rural and estate communities, with Sinhala and Tamil lessons, audio narration, quizzes, guided simulations, and trainer resources.
-- **Proposed technology**: Next.js PWA, Workbox service workers, IndexedDB/Dexie.js, FastAPI, PostgreSQL/Supabase, and a headless CMS.
-
-### EcoChain Lanka | SDG Sprints 2026 Stage 02
-- **Status**: Stage 02 in progress; proposal by Legacy Aurora
-- **Role**: Team Member
-- **Category**: Recycling / SDGs 8, 11, 12, and 13
-- **Description**: A peer-to-peer waste collection concept connecting households, informal collectors, scrap yards, and brands through QR-verified pickups, collector routing, dynamic local pricing, and recovery reporting.
-- **Proposed technology**: Next.js PWA, FastAPI, PostgreSQL/PostGIS, Supabase, OpenStreetMap/OSRM, QR scanning, service workers, and IndexedDB.
-
-### SkillLink Lanka | SDG Sprints 2026 Stage 02
-- **Status**: Stage 02 in progress; proposal by Legacy Aurora
-- **Role**: Team Member
-- **Category**: Informal Work / SDGs 8 and 10
-- **Description**: A secure mobile-first marketplace and verified skill portfolio for informal tradespeople, proposing tiered worker verification, private communication, LankaQR escrow, ratings, and dispute resolution.
-- **Proposed technology**: Next.js PWA, FastAPI, PostgreSQL/PostGIS, WebSockets, WebRTC, object storage, NIC OCR/e-KYC, TVEC/NVQ verification, and LankaQR/LankaPay integrations.
+### SDG Sprints 2026 | Stage 02
+- **Status**: Proceeding to Stage 03 among the Top 10
+- **Role**: Team Member, Legacy Aurora
+- **Category**: Four proposal concepts across civic services, education, recycling, and informal work
+- **CivicLens**: A web-first civic reporting concept with computer-vision report validation, PostGIS duplicate clustering, council ticket workflows, SLA escalation, and public service scorecards. Proposed technology: Next.js 14, FastAPI, PostgreSQL/PostGIS, Redis, Celery, computer vision, and object storage.
+- **DigiEdu**: An offline-first digital literacy and train-the-trainer PWA for rural and estate communities, with Sinhala and Tamil lessons, audio narration, quizzes, guided simulations, and trainer resources. Proposed technology: Next.js PWA, Workbox service workers, IndexedDB/Dexie.js, FastAPI, PostgreSQL/Supabase, and a headless CMS.
+- **EcoChain Lanka**: A peer-to-peer waste collection concept connecting households, informal collectors, scrap yards, and brands through QR-verified pickups, collector routing, dynamic local pricing, and recovery reporting. Proposed technology: Next.js PWA, FastAPI, PostgreSQL/PostGIS, Supabase, OpenStreetMap/OSRM, QR scanning, service workers, and IndexedDB.
+- **SkillLink Lanka**: A secure mobile-first marketplace and verified skill portfolio for informal tradespeople, proposing tiered worker verification, private communication, LankaQR escrow, ratings, and dispute resolution. Proposed technology: Next.js PWA, FastAPI, PostgreSQL/PostGIS, WebSockets, WebRTC, object storage, NIC OCR/e-KYC, TVEC/NVQ verification, and LankaQR/LankaPay integrations.
+- **Note**: All four are proposal-stage concepts; the shared Stage 03 status does not imply completed deployments.
 
 ### Smart School Management System (SSMS)
 - **Status**: Under Progress / Active Development

@@ -16,8 +16,12 @@ A modern, high-performance personal portfolio built with Next.js App Router, Rea
   - **IntelliCon '26 Buildathon** — Top 16 Finalist; Full-Stack Developer on Team HungryBeast's **Passion Discovery Engine**.
   - **The Oracle Challenge (Cre8X 3.0)** — UI/UX Designer on Legacy Aurora's **Smart Travel · Earth**, a Sri Lanka 2100 multimodal mobility concept; not selected to advance.
   - **Tech-Triathlon 2026 Designathon** — Team Lead and Full-Stack Developer on Legacy Aurora's **Waypoint Dispatch Intelligence**; not selected to advance.
+  - **Artemia** — Team Member of HungryBeast on **HEROS**, a proposed community-powered women’s safety ecosystem; reached Round 2 but not selected for the Final.
+  - **DevFest 2026, Track 4: Future of Work** — Full-Stack Developer on HungryBeasts' **ExportReady AI** proposal; competition date December 10, not selected.
+  - **NEXUS 2026 Ideathon** — Team Lead of Legacy Aurora on **CoolNest**, a shelf-life-aware cold-chain and warehouse optimization proposal; Top 6 Finalist.
+  - **SpiritX 2.0** — Team Lead of Legacy Aurora on **StartLine**, a submitted proposal for an offline-first athlete passport supporting referral-based screening, heat-risk guidance, and talent development.
   - **InnovaX 1.0** — Submitted **PathfinderAI** proposal as a member of Legacy Aurora, focused on agentic skill verification and candidate feedback.
-  - **SDG Sprints 2026 Stage 02** — Team Member of Legacy Aurora on four proposals: **CivicLens** (civic reporting), **DigiEdu** (offline digital literacy), **EcoChain Lanka** (community recycling), and **SkillLink Lanka** (verified trades marketplace).
+  - **SDG Sprints 2026** — Team Member of Legacy Aurora on four Stage 02 proposals: **CivicLens**, **DigiEdu**, **EcoChain Lanka**, and **SkillLink Lanka**; proceeding to Stage 03 among the Top 10.
   - **OMLAS Champion 2026** — One Million Leaders Asia (*Completed*).
   - **National Entrepreneurship Development Programme (NEDP Phase 3)** — National Innovation Agency / UoM / Union Bank (*Completed, Jun–Oct 2026*).
   - **1st International Sustainable Research Symposium 2026** — Volunteer (TRACE Expert City).
