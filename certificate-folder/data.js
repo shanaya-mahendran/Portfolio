@@ -15,6 +15,27 @@
 
 globalThis.CERTIFICATES = [
   {
+    src: 'assets/certs/cert-34-nexus-ideathon-finalist-2026.webp',
+    title: 'NEXUS 2026 Ideathon Finalist',
+    issuer: 'Rotaract Club of University of Moratuwa',
+    date: 'December 2026',
+    category: 'Competition'
+  },
+  {
+    src: 'assets/certs/cert-31-trace-innovation-mindset-design-thinking.webp',
+    title: 'Innovation Mindset and Design Thinking Training Programme',
+    issuer: 'TRACE Innovation Academy',
+    date: 'November 2026',
+    category: 'Leadership'
+  },
+  {
+    src: 'assets/certs/cert-54-national-entrepreneurship-development-programme.webp',
+    title: 'National Entrepreneurship Development Programme',
+    issuer: 'Department of Industrial Management, University of Moratuwa',
+    date: 'October 2026',
+    category: 'Entrepreneurship'
+  },
+  {
     src: 'assets/certs/cert-01-omlas-fellowship-2026.webp',
     title: 'One Million Leaders Asia Fellowship 2026',
     issuer: 'OMLAS & NELIS',
@@ -58,6 +79,13 @@ globalThis.CERTIFICATES = [
     category: 'Leadership'
   },
   {
+    src: 'assets/certs/cert-32-intellicon-26-top-15-finalist.webp',
+    title: "IntelliCon '26 Buildathon: Top 15 Finalist",
+    issuer: 'AIESEC in SLIIT',
+    date: '2026',
+    category: 'Competition'
+  },
+  {
     src: 'assets/certs/cert-07-codeverse-git-101.webp',
     title: 'Codeverse Week 3: Git 101 — Hands-On Git & GitHub Workshop',
     issuer: 'Universiti Tun Hussein Onn Malaysia',
@@ -84,6 +112,20 @@ globalThis.CERTIFICATES = [
     issuer: 'IEEE Robotics & Automation Society, University of Moratuwa',
     date: 'September 2026',
     category: 'Career'
+  },
+  {
+    src: 'assets/certs/cert-36-ieee-cs-r10-summer-school-completion.webp',
+    title: 'IEEE Computer Society Region 10 Summer School 2026: Certificate of Completion',
+    issuer: 'IEEE Computer Society Sri Lanka Chapter',
+    date: 'September 2026',
+    category: 'Programming'
+  },
+  {
+    src: 'assets/certs/cert-37-ieee-cs-r10-summer-school-third-place.webp',
+    title: 'IEEE Computer Society R10 Summer School Mini-Ideathon: 3rd Place',
+    issuer: 'IEEE Computer Society Sri Lanka Chapter',
+    date: 'September 2026',
+    category: 'Competition'
   },
   {
     src: 'assets/certs/cert-11-ssoc-season-5.webp',
@@ -213,6 +255,13 @@ globalThis.CERTIFICATES = [
     category: 'Data'
   },
   {
+    src: 'assets/certs/cert-53-walton-build-your-first-ai-chatbot.webp',
+    title: 'Build Your First AI Chatbot: Online AI and Data Science Workshop',
+    issuer: 'Walton International Campus',
+    date: 'January 2026',
+    category: 'AI'
+  },
+  {
     src: 'assets/certs/cert-28-umd-ai-career-empowerment.webp',
     title: 'AI and Career Empowerment',
     issuer: 'University of Maryland Robert H. Smith School of Business',
@@ -232,5 +281,124 @@ globalThis.CERTIFICATES = [
     issuer: 'Forage',
     date: 'January 2026',
     category: 'Programming'
+  },
+  {
+    src: 'assets/certs/cert-40-alliance-cup-karate-first-place.webp',
+    title: '1st Alliance Cup 2025: 1st Place in Full Contact Karate',
+    issuer: 'Sri Lanka Full Contact Karate Do Alliance',
+    date: 'November 2025',
+    category: 'Sports'
+  },
+  {
+    src: 'assets/certs/cert-43-freecodecamp-scientific-computing-python.webp',
+    title: 'Scientific Computing with Python',
+    issuer: 'freeCodeCamp',
+    date: 'November 2025',
+    category: 'Programming'
+  },
+  {
+    src: 'assets/certs/cert-44-freecodecamp-college-algebra-python.webp',
+    title: 'College Algebra with Python',
+    issuer: 'freeCodeCamp',
+    date: 'November 2025',
+    category: 'Programming'
+  },
+  {
+    src: 'assets/certs/cert-39-freecodecamp-responsive-web-design.webp',
+    title: 'Responsive Web Design',
+    issuer: 'freeCodeCamp',
+    date: 'November 2025',
+    category: 'Web design'
+  },
+  {
+    src: 'assets/certs/cert-52-sliit-ai-ml-engineer-stage-1.webp',
+    title: 'AI/ML Engineer — Stage 1',
+    issuer: 'Centre for Open and Distance Education, SLIIT',
+    date: 'September 2025',
+    category: 'AI'
+  },
+  {
+    src: 'assets/certs/cert-42-codl-python-for-beginners.webp',
+    title: 'Python for Beginners',
+    issuer: 'Department of Computer Science and Engineering, University of Moratuwa',
+    date: 'August 2025',
+    category: 'Programming'
+  },
+  {
+    src: 'assets/certs/cert-38-sati-pasala-mindfulness-training.webp',
+    title: 'Mindfulness Practice: Training of Trainers',
+    issuer: 'Sati Pasala Foundation',
+    date: 'August 2025',
+    category: 'Leadership'
+  },
+  {
+    src: 'assets/certs/cert-45-toastmasters-best-tag-role-player.webp',
+    title: 'Best TAG Role Player, 160th Educational Meeting',
+    issuer: 'AATSL Emerging Toastmasters Club',
+    date: 'August 2025',
+    category: 'Leadership'
+  },
+  {
+    src: 'assets/certs/cert-41-toastmasters-timer-appreciation.webp',
+    title: 'First Timer and Timer — 158th Educational Meeting',
+    issuer: 'AATSL Emerging Toastmasters Club',
+    date: 'July 2025',
+    category: 'Leadership'
+  },
+  {
+    src: 'assets/certs/cert-51-opswat-critical-infrastructure-protection.webp',
+    title: 'Introduction to Critical Infrastructure Protection',
+    issuer: 'OPSWAT Academy',
+    date: 'March 2025',
+    category: 'Cybersecurity'
+  },
+  {
+    src: 'assets/certs/cert-33-shitoku-kai-blue-belt.webp',
+    title: 'Shitoku-Kai Karate Blue Belt',
+    issuer: 'International Shitoku-Kai Karate Organization, Sri Lanka',
+    date: 'April 2024',
+    category: 'Sports'
+  },
+  {
+    src: 'assets/certs/cert-48-campus-one-teen-titans-workshop.webp',
+    title: 'Teen Titans: Leadership and Team Development Workshop',
+    issuer: 'Campus One',
+    date: 'December 2023',
+    category: 'Leadership'
+  },
+  {
+    src: 'assets/certs/cert-35-shitoku-kai-white-belt.webp',
+    title: 'Shitoku-Kai Karate White Belt',
+    issuer: 'International Shitoku-Kai Karate Organization, Sri Lanka',
+    date: 'August 2023',
+    category: 'Sports'
+  },
+  {
+    src: 'assets/certs/cert-50-alexandra-college-inter-house-sports.webp',
+    title: 'Inter-House Sports Meet 2020: 1st Place in 800m Running',
+    issuer: 'Alexandra College',
+    date: 'February 2020',
+    category: 'Sports'
+  },
+  {
+    src: 'assets/certs/cert-49-alexandra-college-drawing-award.webp',
+    title: 'Grade 4 Drawing: Highest Aggregate in Promotion Test',
+    issuer: 'Alexandra College',
+    date: '2014',
+    category: 'Art'
+  },
+  {
+    src: 'assets/certs/cert-46-codl-front-end-web-development.webp',
+    title: 'Front-End Web Development',
+    issuer: 'Department of Information Technology, University of Moratuwa',
+    date: 'Date not listed',
+    category: 'Web design'
+  },
+  {
+    src: 'assets/certs/cert-47-codl-web-design-for-beginners.webp',
+    title: 'Web Design for Beginners',
+    issuer: 'Department of Information Technology, University of Moratuwa',
+    date: 'Date not listed',
+    category: 'Web design'
   }
 ];

@@ -13,7 +13,7 @@ A modern, high-performance personal portfolio built with Next.js App Router, Rea
   - Single-accordion card expansion for clean timeline navigation.
 - **Programmes, Volunteering & Achievements**:
   - **IEEE Computer Society R10 Summer School 2026** — Completed; Team Leader of HungryBeast, 3rd Place in Mini Ideathon with **SmartPark**.
-  - **IntelliCon '26 Buildathon** — Top 16 Finalist; Full-Stack Developer on Team HungryBeast's **Passion Discovery Engine**.
+  - **IntelliCon '26 Buildathon** — Top 15 Finalist; Full-Stack Developer on Team HungryBeast's **Passion Discovery Engine**.
   - **The Oracle Challenge (Cre8X 3.0)** — UI/UX Designer on Legacy Aurora's **Smart Travel · Earth**, a Sri Lanka 2100 multimodal mobility concept; not selected to advance.
   - **Tech-Triathlon 2026 Designathon** — Team Lead and Full-Stack Developer on Legacy Aurora's **Waypoint Dispatch Intelligence**; not selected to advance.
   - **Artemia** — Team Member of HungryBeast on **HEROS**, a proposed community-powered women’s safety ecosystem; reached Round 2 but not selected for the Final.

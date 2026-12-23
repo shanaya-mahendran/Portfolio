@@ -287,7 +287,7 @@ export const ARENA_ENTRIES: ArenaEntry[] = [
     event: "IntelliCon '26 Buildathon | AIESEC in SLIIT",
     year: '2026',
     category: 'FINALIST',
-    outcome: 'Top 16 Finalist',
+    outcome: 'Top 15 Finalist',
     outcomeStatus: 'Finalist',
     role: 'Full-Stack Developer',
     teamName: 'HungryBeast',
@@ -376,7 +376,7 @@ export const ARENA_ENTRIES: ArenaEntry[] = [
           notes: 'Three pilot simulation scenarios were planned for the initial product.'
         }
       ],
-      highlightCallout: "HungryBeast reached the top 16 finalists at IntelliCon '26 Buildathon."
+      highlightCallout: "HungryBeast reached the top 15 finalists at IntelliCon '26 Buildathon."
     }
   },
   {

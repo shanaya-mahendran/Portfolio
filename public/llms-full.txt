@@ -317,7 +317,7 @@ This file provides the complete, unabridged plain-text knowledge base for Shanay
 - **Role**: Team Leader, HungryBeast
 - **Overview**: Third-place result for SmartPark OGF, a predictive parking proposal for One Galle Face with demand forecasting, computer vision, an offline-capable driver experience, and fair prorated billing.
 
-### Top 16 Finalist – IntelliCon '26 Buildathon
+### Top 15 Finalist – IntelliCon '26 Buildathon
 - **Date**: 2026
 - **Organization**: AIESEC in SLIIT
 - **Role**: Full-Stack Developer, HungryBeast
